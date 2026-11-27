@@ -1,0 +1,8 @@
+---
+title: "Version Control with Git"
+subtitle: "CSE362 Software Engineering and Professional Practice — Week 1"
+---
+
+## Slides in preparation
+
+The content of this session is being written.

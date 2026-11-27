@@ -1,0 +1,11 @@
+---
+title: "Labs"
+---
+
+Lab instructions are added here before each Thursday lab.
+
+| Week | Lab | Instructions |
+|---|---|---|
+| 1 | Git basics: commits, history, diffs | In preparation |
+| 2 | Pull requests and code review | In preparation |
+| 3 | Onboarding to Kitbook | In preparation |

@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "CSE362 Winter 2027"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: schedule.qmd
+        text: Schedule
+      - href: slides/index.qmd
+        text: Slides
+      - href: labs/index.qmd
+        text: Labs
+      - href: company.qmd
+        text: Company
+      - href: ethics.qmd
+        text: Ethics
+  page-footer:
+    center: "CSE362 Software Engineering and Professional Practice · Royal Military College of Canada"
+
+format:
+  html:
+    theme: [cosmo, site.scss]
+    toc: true

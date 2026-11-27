@@ -1,0 +1,40 @@
+---
+title: "Ethics Presentations"
+---
+
+## Format
+
+Each student gives one presentation of about 25 minutes, followed by questions and discussion.
+
+| Presentation | Date |
+|---|---|
+| 1 | Friday, March 19 |
+| 2 | Friday, April 2 |
+| 3 | Friday, April 9 |
+
+## Requirements
+
+A presentation:
+
+- analyzes one or more real cases,
+- identifies the ethical issue clearly,
+- links the analysis to recognized principles or a professional code, such as the ACM Code of Ethics,
+- relates the issue to decisions the team could face in Kitbook.
+
+## Topics
+
+Topics are drawn from the setting of Kitbook.
+Students choose a topic, which the instructor approves.
+
+- Allocation priority by rank or role, and fairness of access to shared resources
+- Monitoring of personnel through usage and audit records
+- Retention and secondary use of booking data
+- Automated decisions in approvals, and who is accountable for them
+- Accessibility of the booking system
+
+## Assessment
+
+| Component | Weight |
+|---|---|
+| Presentation | 10% |
+| Engagement in the discussions of other presentations | 5% |

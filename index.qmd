@@ -1,0 +1,54 @@
+---
+title: "CSE362 Software Engineering and Professional Practice"
+subtitle: "Winter 2027 · Royal Military College of Canada"
+---
+
+## Course Description
+
+In this course, the class works as one software team at a company, Limestone Software.
+The team maintains and extends Kitbook, a system that units use to book vehicles, rooms and equipment.
+The team inherits a working version of Kitbook that has known defects and missing features.
+
+The course covers version control, requirements, design, testing, continuous integration, security and maintenance.
+It also covers AI-assisted development: working with a coding agent, specifying work before it is implemented, and reviewing the code the agent produces.
+Each team member is responsible for every change they merge, whoever or whatever wrote it.
+
+## Meetings
+
+| Meeting | Time | Room |
+|---|---|---|
+| Lecture | Tuesday 12:00–12:50 | Girouard 149 |
+| Lab | Thursday 13:00–14:50 | Sawyer 5206 |
+| Company session | Friday 10:00–11:50 | Girouard 425 |
+
+The Friday company session is used for sprint planning, sprint reviews, ethics presentations and the midterm exam.
+
+## Instructor
+
+- Dr. Mariam El Mezouar
+- Email: mariam.el-mezouar@rmc.ca
+- Office: Girouard 340, by appointment
+
+## Assessment
+
+| Component | Weight |
+|---|---|
+| Project | 60% |
+| Midterm exam (Friday, March 5) | 25% |
+| Ethics presentation | 10% |
+| Engagement in ethics discussions | 5% |
+
+The project mark combines the team's results at each sprint review with each student's individual contribution.
+Individual contribution is assessed from:
+
+- the quality of the student's pull requests and code reviews,
+- a short walkthrough, at sprint reviews, in which the student explains their own merged code.
+
+## Tools
+
+| Tool | Use |
+|---|---|
+| Git and GitHub | Version control, pull requests, code review, continuous integration |
+| Claude Code | Coding agent used for AI-assisted development |
+| Slack | Team communication |
+| Python and Flask | Language and web framework of Kitbook |

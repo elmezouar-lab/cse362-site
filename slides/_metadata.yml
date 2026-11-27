@@ -1,0 +1,9 @@
+format:
+  revealjs:
+    theme: [default, ../rmc.scss]
+    slide-number: c
+    footer: "CSE362 · Winter 2027 · Royal Military College of Canada"
+    code-line-numbers: false
+    embed-resources: true
+    mermaid:
+      theme: neutral
