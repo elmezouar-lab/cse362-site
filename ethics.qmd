@@ -18,19 +18,12 @@ A presentation:
 
 - analyzes one or more real cases,
 - identifies the ethical issue clearly,
-- links the analysis to recognized principles or a professional code, such as the ACM Code of Ethics,
-- relates the issue to decisions the team could face in Kitbook.
+- links the analysis to recognized principles or a professional code, such as the ACM Code of Ethics.
 
 ## Topics
 
-Topics are drawn from the setting of Kitbook.
-Students choose a topic, which the instructor approves.
-
-- Allocation priority by rank or role, and fairness of access to shared resources
-- Monitoring of personnel through usage and audit records
-- Retention and secondary use of booking data
-- Automated decisions in approvals, and who is accountable for them
-- Accessibility of the booking system
+The list of topics will be published later in the term.
+Each student then chooses a topic, which the instructor approves.
 
 ## Assessment
 
