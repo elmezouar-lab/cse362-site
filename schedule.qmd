@@ -11,15 +11,15 @@ Slides and lab instructions for each week are on the [Slides](slides/index.qmd) 
 |---|---|---|---|
 | 1 (Jan 12–15) | Course and company introduction | Git basics: commits, history, diffs | Branches and merges |
 | 2 (Jan 19–22) | Remote repositories and GitHub | Pull requests and code review in the practice repository | Merge conflicts; fixing a pull request that fails CI |
-| 3 (Jan 26–29) | Professional workflow: issues, branch protection, CI | Onboarding to Kitbook | AI-assisted development: coding agents, specifications |
-| 4 (Feb 2–5) | Requirements: user stories, acceptance criteria | Coding agent setup; first agent-assisted bug fix | Sprint 1 planning |
-| 5 (Feb 9–12) | Testing and continuous integration | Sprint 1 work | Sprint 1 review; Sprint 2 planning |
+| 3 (Jan 26–29) | Professional workflow: issues, branch protection, CI; agent context | Onboarding to Kitbook | AI-assisted development: coding agents, specifications |
+| 4 (Feb 2–5) | Requirements: user stories, acceptance criteria; knowledge persistence | Coding agent setup; first agent-assisted bug fix | Sprint 1 planning |
+| 5 (Feb 9–12) | Testing and continuous integration; quality checks and hooks | Sprint 1 work | Sprint 1 review; Sprint 2 planning |
 | Reading week | | | |
 | 6 (Feb 23–26) | Concurrency and data integrity | Sprint 2 work | Sprint 2 work |
-| 7 (Mar 2–5) | Architecture and design decisions | Sprint 2 work | Midterm exam |
-| 8 (Mar 9–12) | Security and access control | Sprint 2 work | Sprint 2 review; Sprint 3 planning |
-| 9 (Mar 16–19) | External integrations and idempotency | Sprint 3 work | Ethics presentation 1 |
-| 10 (Mar 23–26) | Performance and load testing | Sprint 3 work | No class (Good Friday) |
+| 7 (Mar 2–5) | Architecture and design decisions; agent orchestration | Sprint 2 work | Midterm exam |
+| 8 (Mar 9–12) | Security and access control; agent guardrails | Sprint 2 work | Sprint 2 review; Sprint 3 planning |
+| 9 (Mar 16–19) | External integrations and idempotency; Model Context Protocol | Sprint 3 work | Ethics presentation 1 |
+| 10 (Mar 23–26) | Performance and load testing; cost of agent use | Sprint 3 work | No class (Good Friday) |
 | 11 (Mar 30–Apr 2) | Monitoring and release management | Sprint 3 review; Sprint 4 planning | Ethics presentation 2 |
 | 12 (Apr 6–9) | Maintenance and refactoring | Sprint 4 work | Ethics presentation 3 |
 | 13 (Apr 13–16) | Course wrap-up | Final release | Final presentation |
