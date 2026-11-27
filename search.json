@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "Classes start on Monday, January 11 and end on Friday, April 16. Reading week is February 15–19. There is no class on Friday, March 26 (Good Friday). Slides and lab instructions for each week are on the Slides and Labs pages.\n\n\n\n\n\n\n\n\n\nWeek\nTuesday lecture\nThursday lab\nFriday session\n\n\n\n\n1 (Jan 12–15)\nCourse and company introduction\nGit basics: commits, history, diffs\nBranches and merges\n\n\n2 (Jan 19–22)\nRemote repositories and GitHub\nPull requests and code review in the practice repository\nMerge conflicts; fixing a pull request that fails CI\n\n\n3 (Jan 26–29)\nProfessional workflow: issues, branch protection, CI\nOnboarding to Kitbook\nAI-assisted development: coding agents, specifications\n\n\n4 (Feb 2–5)\nRequirements: user stories, acceptance criteria\nCoding agent setup; first agent-assisted bug fix\nSprint 1 planning\n\n\n5 (Feb 9–12)\nTesting and continuous integration\nSprint 1 work\nSprint 1 review; Sprint 2 planning\n\n\nReading week\n\n\n\n\n\n6 (Feb 23–26)\nConcurrency and data integrity\nSprint 2 work\nSprint 2 work\n\n\n7 (Mar 2–5)\nArchitecture and design decisions\nSprint 2 work\nMidterm exam\n\n\n8 (Mar 9–12)\nSecurity and access control\nSprint 2 work\nSprint 2 review; Sprint 3 planning\n\n\n9 (Mar 16–19)\nExternal integrations and idempotency\nSprint 3 work\nEthics presentation 1\n\n\n10 (Mar 23–26)\nPerformance and load testing\nSprint 3 work\nNo class (Good Friday)\n\n\n11 (Mar 30–Apr 2)\nMonitoring and release management\nSprint 3 review; Sprint 4 planning\nEthics presentation 2\n\n\n12 (Apr 6–9)\nMaintenance and refactoring\nSprint 4 work\nEthics presentation 3\n\n\n13 (Apr 13–16)\nCourse wrap-up\nFinal release\nFinal presentation"
+  },
+  {
+    "objectID": "labs/index.html",
+    "href": "labs/index.html",
+    "title": "Labs",
+    "section": "",
+    "text": "Lab instructions are added here before each Thursday lab.\n\n\n\nWeek\nLab\nInstructions\n\n\n\n\n1\nGit basics: commits, history, diffs\nIn preparation\n\n\n2\nPull requests and code review\nIn preparation\n\n\n3\nOnboarding to Kitbook\nIn preparation"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#slides-in-preparation",
+    "href": "slides/week01-git-basics.html#slides-in-preparation",
+    "title": "Version Control with Git",
+    "section": "Slides in preparation",
+    "text": "Slides in preparation\nThe content of this session is being written."
+  },
+  {
+    "objectID": "ethics.html",
+    "href": "ethics.html",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#format",
+    "href": "ethics.html#format",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#requirements",
+    "href": "ethics.html#requirements",
+    "title": "Ethics Presentations",
+    "section": "Requirements",
+    "text": "Requirements\nA presentation:\n\nanalyzes one or more real cases,\nidentifies the ethical issue clearly,\nlinks the analysis to recognized principles or a professional code, such as the ACM Code of Ethics,\nrelates the issue to decisions the team could face in Kitbook."
+  },
+  {
+    "objectID": "ethics.html#topics",
+    "href": "ethics.html#topics",
+    "title": "Ethics Presentations",
+    "section": "Topics",
+    "text": "Topics\nTopics are drawn from the setting of Kitbook. Students choose a topic, which the instructor approves.\n\nAllocation priority by rank or role, and fairness of access to shared resources\nMonitoring of personnel through usage and audit records\nRetention and secondary use of booking data\nAutomated decisions in approvals, and who is accountable for them\nAccessibility of the booking system"
+  },
+  {
+    "objectID": "ethics.html#assessment",
+    "href": "ethics.html#assessment",
+    "title": "Ethics Presentations",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nPresentation\n10%\n\n\nEngagement in the discussions of other presentations\n5%"
+  },
+  {
+    "objectID": "company.html",
+    "href": "company.html",
+    "title": "Limestone Software",
+    "section": "",
+    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
+  },
+  {
+    "objectID": "company.html#the-product",
+    "href": "company.html#the-product",
+    "title": "Limestone Software",
+    "section": "",
+    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
+  },
+  {
+    "objectID": "company.html#roles",
+    "href": "company.html#roles",
+    "title": "Limestone Software",
+    "section": "Roles",
+    "text": "Roles\n\n\n\n\n\n\n\nRole\nHeld by\n\n\n\n\nClient and engineering manager\nDr. El Mezouar\n\n\nEngineer: bookings and availability\nTo be assigned in week 3\n\n\nEngineer: approvals and access control\nTo be assigned in week 3\n\n\nEngineer: inventory, maintenance and audit\nTo be assigned in week 3\n\n\nTech lead\nRotates each sprint\n\n\n\nThe tech lead plans the sprint with the team and merges approved pull requests."
+  },
+  {
+    "objectID": "company.html#sprints",
+    "href": "company.html#sprints",
+    "title": "Limestone Software",
+    "section": "Sprints",
+    "text": "Sprints\nA sprint is a fixed period in which the team delivers a set of agreed changes.\n\n\n\nSprint\nWeeks\nPlanning\nReview\n\n\n\n\n1\n4–5\nFriday, February 5\nFriday, February 12\n\n\n2\n6–8\nFriday, February 12\nFriday, March 12\n\n\n3\n9–11\nFriday, March 12\nThursday, April 1\n\n\n4\n11–13\nThursday, April 1\nFinal release Thursday, April 15"
+  },
+  {
+    "objectID": "company.html#workflow-rules",
+    "href": "company.html#workflow-rules",
+    "title": "Limestone Software",
+    "section": "Workflow Rules",
+    "text": "Workflow Rules\nThese rules apply from week 3, when the team starts work on Kitbook.\n\nEvery change starts as an issue with a written specification and acceptance criteria.\nEvery change is made on a branch and merged through a pull request.\nNo one pushes directly to main.\nA pull request is merged only when:\n\nall tests pass in continuous integration,\nthe AI reviewer’s comments are answered or dismissed with a reason,\none teammate has approved it.\n\nEach engineer is responsible for every line they merge, including lines written by a coding agent."
+  },
+  {
+    "objectID": "company.html#friday-sessions",
+    "href": "company.html#friday-sessions",
+    "title": "Limestone Software",
+    "section": "Friday Sessions",
+    "text": "Friday Sessions\n\n\n\n\n\n\n\nSession\nContent\n\n\n\n\nSprint planning\nThe client presents requests as issues. The team selects and estimates the sprint’s work. Each engineer writes the specification for a first issue.\n\n\nSprint review\nThe team demonstrates the release. Each engineer walks through one of their merged pull requests. The team holds a retrospective and records its process decisions."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "",
+    "text": "In this course, the class works as one software team at a company, Limestone Software. The team maintains and extends Kitbook, a system that units use to book vehicles, rooms and equipment. The team inherits a working version of Kitbook that has known defects and missing features.\nThe course covers version control, requirements, design, testing, continuous integration, security and maintenance. It also covers AI-assisted development: working with a coding agent, specifying work before it is implemented, and reviewing the code the agent produces. Each team member is responsible for every change they merge, whoever or whatever wrote it."
+  },
+  {
+    "objectID": "index.html#course-description",
+    "href": "index.html#course-description",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "",
+    "text": "In this course, the class works as one software team at a company, Limestone Software. The team maintains and extends Kitbook, a system that units use to book vehicles, rooms and equipment. The team inherits a working version of Kitbook that has known defects and missing features.\nThe course covers version control, requirements, design, testing, continuous integration, security and maintenance. It also covers AI-assisted development: working with a coding agent, specifying work before it is implemented, and reviewing the code the agent produces. Each team member is responsible for every change they merge, whoever or whatever wrote it."
+  },
+  {
+    "objectID": "index.html#meetings",
+    "href": "index.html#meetings",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "Meetings",
+    "text": "Meetings\n\n\n\nMeeting\nTime\nRoom\n\n\n\n\nLecture\nTuesday 12:00–12:50\nGirouard 149\n\n\nLab\nThursday 13:00–14:50\nSawyer 5206\n\n\nCompany session\nFriday 10:00–11:50\nGirouard 425\n\n\n\nThe Friday company session is used for sprint planning, sprint reviews, ethics presentations and the midterm exam."
+  },
+  {
+    "objectID": "index.html#instructor",
+    "href": "index.html#instructor",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "Instructor",
+    "text": "Instructor\n\nDr. Mariam El Mezouar\nEmail: mariam.el-mezouar@rmc.ca\nOffice: Girouard 340, by appointment"
+  },
+  {
+    "objectID": "index.html#assessment",
+    "href": "index.html#assessment",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nProject\n60%\n\n\nMidterm exam (Friday, March 5)\n25%\n\n\nEthics presentation\n10%\n\n\nEngagement in ethics discussions\n5%\n\n\n\nThe project mark combines the team’s results at each sprint review with each student’s individual contribution. Individual contribution is assessed from:\n\nthe quality of the student’s pull requests and code reviews,\na short walkthrough, at sprint reviews, in which the student explains their own merged code."
+  },
+  {
+    "objectID": "index.html#tools",
+    "href": "index.html#tools",
+    "title": "CSE362 Software Engineering and Professional Practice",
+    "section": "Tools",
+    "text": "Tools\n\n\n\n\n\n\n\nTool\nUse\n\n\n\n\nGit and GitHub\nVersion control, pull requests, code review, continuous integration\n\n\nClaude Code\nCoding agent used for AI-assisted development\n\n\nSlack\nTeam communication\n\n\nPython and Flask\nLanguage and web framework of Kitbook"
+  }
+]
