@@ -4,7 +4,14 @@
     "href": "schedule.html",
     "title": "Schedule",
     "section": "",
-    "text": "Classes start on Monday, January 11 and end on Friday, April 16. Reading week is February 15–19. There is no class on Friday, March 26 (Good Friday). Slides and lab instructions for each week are on the Slides and Labs pages.\n\n\n\n\n\n\n\n\n\nWeek\nTuesday lecture\nThursday lab\nFriday session\n\n\n\n\n1 (Jan 12–15)\nCourse and company introduction\nGit basics: commits, history, diffs\nBranches and merges\n\n\n2 (Jan 19–22)\nRemote repositories and GitHub\nPull requests and code review in the practice repository\nMerge conflicts; fixing a pull request that fails CI\n\n\n3 (Jan 26–29)\nProfessional workflow: issues, branch protection, CI; agent context\nOnboarding to Kitbook\nAI-assisted development: coding agents, specifications\n\n\n4 (Feb 2–5)\nRequirements: user stories, acceptance criteria; knowledge persistence\nCoding agent setup; first agent-assisted bug fix\nSprint 1 planning\n\n\n5 (Feb 9–12)\nTesting and continuous integration; quality checks and hooks\nSprint 1 work\nSprint 1 review; Sprint 2 planning\n\n\nReading week\n\n\n\n\n\n6 (Feb 23–26)\nConcurrency and data integrity\nSprint 2 work\nSprint 2 work\n\n\n7 (Mar 2–5)\nArchitecture and design decisions; agent orchestration\nSprint 2 work\nMidterm exam\n\n\n8 (Mar 9–12)\nSecurity and access control; agent guardrails\nSprint 2 work\nSprint 2 review; Sprint 3 planning\n\n\n9 (Mar 16–19)\nExternal integrations and idempotency; Model Context Protocol\nSprint 3 work\nEthics presentation 1\n\n\n10 (Mar 23–26)\nPerformance and load testing; cost of agent use\nSprint 3 work\nNo class (Good Friday)\n\n\n11 (Mar 30–Apr 2)\nMonitoring and release management\nSprint 3 review; Sprint 4 planning\nEthics presentation 2\n\n\n12 (Apr 6–9)\nMaintenance and refactoring\nSprint 4 work\nEthics presentation 3\n\n\n13 (Apr 13–16)\nCourse wrap-up\nFinal release\nFinal presentation"
+    "text": "Classes start on Monday, January 11 and end on Friday, April 16. Reading week is February 15–19. There is no class on Friday, March 26 (Good Friday). Topics with a link open their slides or lab instructions. All published materials are also listed on the Slides and Labs pages.\n\n\n\nWeek\nTuesday lecture\nThursday lab\nFriday session\n\n\n\n\n1 (Jan 12–15)\nCourse and company introduction\nGit basics: commits, history, diffs\nBranches and merges\n\n\n2 (Jan 19–22)\nRemote repositories and GitHub\nPull requests and code review in the practice repository\nMerge conflicts; fixing a pull request that fails CI\n\n\n3 (Jan 26–29)\nProfessional workflow: issues, branch protection, CI; agent context\nOnboarding to Kitbook\nAI-assisted development: coding agents, specifications\n\n\n4 (Feb 2–5)\nRequirements: user stories, acceptance criteria; knowledge persistence\nCoding agent setup; first agent-assisted bug fix\nSprint 1 planning\n\n\n5 (Feb 9–12)\nTesting and continuous integration; quality checks and hooks\nSprint 1 work\nSprint 1 review; Sprint 2 planning\n\n\nReading week\n\n\n\n\n\n6 (Feb 23–26)\nConcurrency and data integrity\nSprint 2 work\nSprint 2 work\n\n\n7 (Mar 2–5)\nArchitecture and design decisions; agent orchestration\nSprint 2 work\nMidterm exam\n\n\n8 (Mar 9–12)\nSecurity and access control; agent guardrails\nSprint 2 work\nSprint 2 review; Sprint 3 planning\n\n\n9 (Mar 16–19)\nExternal integrations and idempotency; Model Context Protocol\nSprint 3 work\nEthics presentation 1\n\n\n10 (Mar 23–26)\nPerformance and load testing; cost of agent use\nSprint 3 work\nNo class (Good Friday)\n\n\n11 (Mar 30–Apr 2)\nMonitoring and release management\nSprint 3 review; Sprint 4 planning\nEthics presentation 2\n\n\n12 (Apr 6–9)\nMaintenance and refactoring\nSprint 4 work\nEthics presentation 3\n\n\n13 (Apr 13–16)\nCourse wrap-up\nFinal release\nFinal presentation"
+  },
+  {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Slides",
+    "section": "",
+    "text": "Slides are added here before each session. Each deck opens in the browser. The HTML download works offline exactly as in class. The PDF has one page per slide, for printing or notes. In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.\n\n\n\nWeek\nSession\nSlides\nOffline\n\n\n\n\n1\nCourse and company introduction\nOpen\nHTML · PDF\n\n\n1\nGit basics (Thursday lab)\nOpen\nHTML · PDF"
   },
   {
     "objectID": "labs/index.html",
@@ -14,11 +21,193 @@
     "text": "Lab instructions are added here before each Thursday lab.\n\n\n\nWeek\nLab\nInstructions\n\n\n\n\n1\nGit basics\nLab 1\n\n\n2\nPull requests and code review\nIn preparation\n\n\n3\nOnboarding to Kitbook\nIn preparation"
   },
   {
-    "objectID": "slides.html",
-    "href": "slides.html",
-    "title": "Slides",
+    "objectID": "company.html",
+    "href": "company.html",
+    "title": "Limestone Software",
     "section": "",
-    "text": "Slides are added here before each session. Each deck opens in the browser. In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.\n\n\n\nWeek\nSession\nSlides\n\n\n\n\n1\nCourse and company introduction\nOpen\n\n\n1\nGit basics (Thursday lab)\nOpen"
+    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
+  },
+  {
+    "objectID": "company.html#the-product",
+    "href": "company.html#the-product",
+    "title": "Limestone Software",
+    "section": "",
+    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
+  },
+  {
+    "objectID": "company.html#roles",
+    "href": "company.html#roles",
+    "title": "Limestone Software",
+    "section": "Roles",
+    "text": "Roles\n\n\n\n\n\n\n\nRole\nHeld by\n\n\n\n\nClient and engineering manager\nDr. El Mezouar\n\n\nEngineer: bookings and availability\nTo be assigned in week 3\n\n\nEngineer: approvals and access control\nTo be assigned in week 3\n\n\nEngineer: inventory, maintenance and audit\nTo be assigned in week 3\n\n\nTech lead\nRotates each sprint\n\n\n\nThe tech lead plans the sprint with the team and merges approved pull requests."
+  },
+  {
+    "objectID": "company.html#sprints",
+    "href": "company.html#sprints",
+    "title": "Limestone Software",
+    "section": "Sprints",
+    "text": "Sprints\nA sprint is a fixed period in which the team delivers a set of agreed changes.\n\n\n\nSprint\nWeeks\nPlanning\nReview\n\n\n\n\n1\n4–5\nFriday, February 5\nFriday, February 12\n\n\n2\n6–8\nFriday, February 12\nFriday, March 12\n\n\n3\n9–11\nFriday, March 12\nThursday, April 1\n\n\n4\n11–13\nThursday, April 1\nFinal release Thursday, April 15"
+  },
+  {
+    "objectID": "company.html#workflow-rules",
+    "href": "company.html#workflow-rules",
+    "title": "Limestone Software",
+    "section": "Workflow Rules",
+    "text": "Workflow Rules\nThese rules apply from week 3, when the team starts work on Kitbook.\n\nEvery change starts as an issue with a written specification and acceptance criteria.\nEvery change is made on a branch and merged through a pull request.\nNo one pushes directly to main.\nA pull request is merged only when:\n\nall tests pass in continuous integration,\nthe AI reviewer’s comments are answered or dismissed with a reason,\none teammate has approved it.\n\nEach engineer is responsible for every line they merge, including lines written by a coding agent."
+  },
+  {
+    "objectID": "company.html#friday-sessions",
+    "href": "company.html#friday-sessions",
+    "title": "Limestone Software",
+    "section": "Friday Sessions",
+    "text": "Friday Sessions\n\n\n\n\n\n\n\nSession\nContent\n\n\n\n\nSprint planning\nThe client presents requests as issues. The team selects and estimates the sprint’s work. Each engineer writes the specification for a first issue.\n\n\nSprint review\nThe team demonstrates the release. Each engineer walks through one of their merged pull requests. The team holds a retrospective and records its process decisions."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#configuring-git",
+    "href": "slides/week01-git-basics.html#configuring-git",
+    "title": "Git Basics",
+    "section": "Configuring Git",
+    "text": "Configuring Git\n$ git --version\n$ git config --global user.name \"Jordan Lee\"\n$ git config --global user.email \"jordan.lee@example.org\"\n\ngit --version checks that Git is installed.\nThe two git config commands set the author’s name and email.\nGit records this name and email in every commit.\n--global applies the setting to every repository on the computer, so these commands are run once."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#creating-a-repository",
+    "href": "slides/week01-git-basics.html#creating-a-repository",
+    "title": "Git Basics",
+    "section": "Creating a Repository",
+    "text": "Creating a Repository\n$ git init -b main\nInitialized empty Git repository in ~/kitbook-practice/.git/\n\ngit init turns the current folder into a repository by creating the hidden .git folder.\n-b main names the first branch main. Branches are introduced on Friday.\n\nWorking directory.gitignore untrackedREADME.md untrackedkitbook.py untrackedresources.csv untracked→Staging areaEmpty→RepositoryNo commits yet"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#reading-the-output-of-git-status",
+    "href": "slides/week01-git-basics.html#reading-the-output-of-git-status",
+    "title": "Git Basics",
+    "section": "Reading the Output of git status",
+    "text": "Reading the Output of git status\n$ git status\nOn branch main\n\nNo commits yet\n\nUntracked files:\n  (use \"git add &lt;file&gt;...\" to include in what will be committed)\n    .gitignore\n    README.md\n    kitbook.py\n    resources.csv\n\nnothing added to commit but untracked files present (use \"git add\" to track)\n\nUntracked file: a file in the working directory that Git does not record yet.\ngit status also suggests the next command, here git add."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#recording-the-first-commit",
+    "href": "slides/week01-git-basics.html#recording-the-first-commit",
+    "title": "Git Basics",
+    "section": "Recording the First Commit",
+    "text": "Recording the First Commit\n$ git add .\n$ git commit -m \"Add starting files\"\n[main (root-commit) 2e35885] Add starting files\n 4 files changed, 81 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 README.md\n create mode 100644 kitbook.py\n create mode 100644 resources.csv\n\ngit add . stages every change in the current folder. The dot means “this folder”.\ngit commit -m records the staged changes. The text after -m is the commit message."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#state-after-the-first-commit",
+    "href": "slides/week01-git-basics.html#state-after-the-first-commit",
+    "title": "Git Basics",
+    "section": "State After the First Commit",
+    "text": "State After the First Commit\nWorking directory.gitignoreREADME.mdkitbook.pyresources.csv→Staging areaEmpty→Repository2e35885 Add starting files\n\nThe repository now holds one commit, 2e35885, containing all four files.\nThe working directory matches that commit, and the staging area is empty."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#changing-a-file",
+    "href": "slides/week01-git-basics.html#changing-a-file",
+    "title": "Git Basics",
+    "section": "Changing a File",
+    "text": "Changing a File\n\nA line for handheld radio set 4 is added to resources.csv in an editor.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   resources.csv\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\n\nChanges not staged for commit lists changes that exist only in the working directory.\n\nWorking directoryresources.csv changed→Staging areaEmpty→Repository2e35885 Add starting files"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#viewing-uncommitted-changes",
+    "href": "slides/week01-git-basics.html#viewing-uncommitted-changes",
+    "title": "Git Basics",
+    "section": "Viewing Uncommitted Changes",
+    "text": "Viewing Uncommitted Changes\n\nDiff: a listing of the lines that differ between two versions of a file.\n\n$ git diff\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..e0f0462 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n\nA line starting with + was added. A line starting with - was removed.\nLines without a sign are unchanged and are shown for context."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#staging-a-change",
+    "href": "slides/week01-git-basics.html#staging-a-change",
+    "title": "Git Basics",
+    "section": "Staging a Change",
+    "text": "Staging a Change\n$ git status\nOn branch main\nChanges to be committed:\n  (use \"git restore --staged &lt;file&gt;...\" to unstage)\n    modified:   resources.csv\n\ngit add resources.csv moved the change to the staging area.\nChanges to be committed is how git status lists the staging area.\ngit diff --staged shows the staged lines, in the same format as git diff.\n\nWorking directoryEmpty→Staging arearesources.csv staged→Repository2e35885 Add starting files"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#committing-the-staged-change",
+    "href": "slides/week01-git-basics.html#committing-the-staged-change",
+    "title": "Git Basics",
+    "section": "Committing the Staged Change",
+    "text": "Committing the Staged Change\n$ git commit -m \"Add handheld radio set 4\"\n[main 4596de3] Add handheld radio set 4\n 1 file changed, 1 insertion(+)\n\nThe commit received the identifier 4596de3.\nThe working directory now matches the latest commit, and the staging area is empty again.\n\nWorking directoryEmpty→Staging areaEmpty→Repository4596de3 Add handheld radio set 42e35885 Add starting files"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#two-changes-in-the-working-directory",
+    "href": "slides/week01-git-basics.html#two-changes-in-the-working-directory",
+    "title": "Git Basics",
+    "section": "Two Changes in the Working Directory",
+    "text": "Two Changes in the Working Directory\n\nTwo unrelated changes are waiting. Each should be recorded in its own commit, so that each commit contains one complete change.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   README.md\n    modified:   resources.csv\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\nWorking directoryREADME.md changedresources.csv changed→Staging areaEmpty→Repository4596de3 Add handheld radio set 42e35885 Add starting files"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#removing-a-change-from-the-staging-area",
+    "href": "slides/week01-git-basics.html#removing-a-change-from-the-staging-area",
+    "title": "Git Basics",
+    "section": "Removing a Change from the Staging Area",
+    "text": "Removing a Change from the Staging Area\n$ git status\nOn branch main\nChanges to be committed:\n  (use \"git restore --staged &lt;file&gt;...\" to unstage)\n    modified:   README.md\n\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   resources.csv\n\nHere README.md was staged first by mistake.\n\n$ git restore --staged README.md\n\ngit restore --staged moves the change back to the working directory. The change itself is kept."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#recording-the-two-changes-separately",
+    "href": "slides/week01-git-basics.html#recording-the-two-changes-separately",
+    "title": "Git Basics",
+    "section": "Recording the Two Changes Separately",
+    "text": "Recording the Two Changes Separately\n$ git add resources.csv\n$ git commit -m \"Add portable projector 2\"\n[main d1f2e79] Add portable projector 2\n 1 file changed, 1 insertion(+)\n$ git add README.md\n$ git commit -m \"Document the resource code format\"\n[main 0b0e357] Document the resource code format\n 1 file changed, 2 insertions(+)\nWorking directoryEmpty→Staging areaEmpty→Repository0b0e357 Document the resource code formatd1f2e79 Add portable projector 24596de3 Add handheld radio set 42e35885 Add starting files"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#viewing-the-history",
+    "href": "slides/week01-git-basics.html#viewing-the-history",
+    "title": "Git Basics",
+    "section": "Viewing the History",
+    "text": "Viewing the History\n$ git log --oneline\n0b0e357 Document the resource code format\nd1f2e79 Add portable projector 2\n4596de3 Add handheld radio set 4\n2e35885 Add starting files\n\ngit log --oneline lists one commit per line, newest first.\ngit log without --oneline also shows the author and date of each commit:\n\n$ git log -n 1\ncommit 0b0e357f752f5467f3c682e70494d9e8674bb221\nAuthor: Jordan Lee &lt;jordan.lee@example.org&gt;\nDate:   Thu Jan 14 13:28:00 2027 -0500\n\n    Document the resource code format"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#viewing-one-commit",
+    "href": "slides/week01-git-basics.html#viewing-one-commit",
+    "title": "Git Basics",
+    "section": "Viewing One Commit",
+    "text": "Viewing One Commit\n$ git show 4596de3\ncommit 4596de3c1d41f0e429e05085e6c58d8f1a3f3ada\nAuthor: Jordan Lee &lt;jordan.lee@example.org&gt;\nDate:   Thu Jan 14 13:14:00 2027 -0500\n\n    Add handheld radio set 4\n\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..e0f0462 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n\ngit show displays a commit’s details followed by the diff it introduced."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#viewing-an-earlier-version-of-a-file",
+    "href": "slides/week01-git-basics.html#viewing-an-earlier-version-of-a-file",
+    "title": "Git Basics",
+    "section": "Viewing an Earlier Version of a File",
+    "text": "Viewing an Earlier Version of a File\n$ git show 2e35885:resources.csv\ncode,name,type\nVEH-01,Light utility vehicle 1,vehicle\nVEH-02,Light utility vehicle 2,vehicle\nRM-101,Briefing room A,room\nRAD-01,Handheld radio set 1,equipment\nRAD-02,Handheld radio set 2,equipment\nRAD-03,Handheld radio set 3,equipment\nPRJ-01,Portable projector 1,equipment\n\ngit show 2e35885:resources.csv prints the file as it was in commit 2e35885.\nThe working directory does not change."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#comparing-two-commits",
+    "href": "slides/week01-git-basics.html#comparing-two-commits",
+    "title": "Git Basics",
+    "section": "Comparing Two Commits",
+    "text": "Comparing Two Commits\n$ git diff 2e35885 HEAD -- resources.csv\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..b0f965f 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,5 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n+PRJ-02,Portable projector 2,equipment\n\ngit diff 2e35885 HEAD compares the first commit with the latest one.\nHEAD is Git’s name for the latest commit.\n-- resources.csv limits the comparison to one file."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#restoring-an-earlier-version-of-a-file",
+    "href": "slides/week01-git-basics.html#restoring-an-earlier-version-of-a-file",
+    "title": "Git Basics",
+    "section": "Restoring an Earlier Version of a File",
+    "text": "Restoring an Earlier Version of a File\n\nThe unit no longer has portable projector 2, so resources.csv should return to its version in commit 4596de3.\n\n$ git restore --source=4596de3 resources.csv\n$ git add resources.csv\n$ git commit -m \"Remove portable projector 2, which the unit no longer has\"\n[main f49635c] Remove portable projector 2, which the unit no longer has\n 1 file changed, 1 deletion(-)\n\ngit restore --source copies the earlier version into the working directory. The change is then staged and committed as usual.\nThe history keeps every commit. Restoring adds a new commit and deletes nothing."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#an-unwanted-change",
+    "href": "slides/week01-git-basics.html#an-unwanted-change",
+    "title": "Git Basics",
+    "section": "An Unwanted Change",
+    "text": "An Unwanted Change\n\nA line in kitbook.py was deleted by mistake.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   kitbook.py\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\nWorking directorykitbook.py changed→Staging areaEmpty→Repositoryf49635c Remove portable projector 2, ...…"
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#undoing-an-uncommitted-change",
+    "href": "slides/week01-git-basics.html#undoing-an-uncommitted-change",
+    "title": "Git Basics",
+    "section": "Undoing an Uncommitted Change",
+    "text": "Undoing an Uncommitted Change\n$ git restore kitbook.py\n$ git status\nOn branch main\nnothing to commit, working tree clean\n\ngit restore kitbook.py returns the file to its version in the latest commit.\nThe discarded change cannot be recovered, because it was never committed.\nWorking tree is Git’s name for the working directory."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#writing-commit-messages",
+    "href": "slides/week01-git-basics.html#writing-commit-messages",
+    "title": "Git Basics",
+    "section": "Writing Commit Messages",
+    "text": "Writing Commit Messages\n\nOne question separates a useful message from a poor one: does the message say what changed and why?\n\n\n\n\n\n\n\n\nPoor message\nUseful message\n\n\n\n\nupdate\nAdd handheld radio set 4\n\n\nfix stuff\nReject bookings that end before they start\n\n\nchanges\nRemove portable projector 2, which the unit no longer has\n\n\n\n\nThe first line is a short summary, written as a command: “Add”, not “Added”.\nThe reason is added when it is not obvious from the change itself."
+  },
+  {
+    "objectID": "slides/week01-git-basics.html#lab-tasks",
+    "href": "slides/week01-git-basics.html#lab-tasks",
+    "title": "Git Basics",
+    "section": "Lab Tasks",
+    "text": "Lab Tasks\n\n\n\nPart\nContent\n\n\n\n\nB\nRecording changes\n\n\nC\nOne change per commit\n\n\nD\nReturning to earlier versions\n\n\nE\nFiles that Git ignores\n\n\nCheck-off\nHistory and two questions at the computer\n\n\n\n\nInstructions: Lab 1 on the course site"
   },
   {
     "objectID": "slides/week01-course-introduction.html#scope-of-the-course",
@@ -196,242 +385,18 @@
     "text": "Before Thursday’s Lab\n\nRequired before the lab:\n\na GitHub account, with the username sent to the instructor,\nGit, Python 3 and VS Code installed on a laptop,\nthe Slack invitation accepted.\n\nCourse site: https://elmezouar-lab.github.io/cse362-site/"
   },
   {
-    "objectID": "ethics.html",
-    "href": "ethics.html",
-    "title": "Ethics Presentations",
-    "section": "",
-    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
-  },
-  {
-    "objectID": "ethics.html#format",
-    "href": "ethics.html#format",
-    "title": "Ethics Presentations",
-    "section": "",
-    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
-  },
-  {
-    "objectID": "ethics.html#requirements",
-    "href": "ethics.html#requirements",
-    "title": "Ethics Presentations",
-    "section": "Requirements",
-    "text": "Requirements\nA presentation:\n\nanalyzes one or more real cases,\nidentifies the ethical issue clearly,\nlinks the analysis to recognized principles or a professional code, such as the ACM Code of Ethics."
-  },
-  {
-    "objectID": "ethics.html#topics",
-    "href": "ethics.html#topics",
-    "title": "Ethics Presentations",
-    "section": "Topics",
-    "text": "Topics\nThe list of topics will be published later in the term. Each student then chooses a topic, which the instructor approves."
-  },
-  {
-    "objectID": "ethics.html#assessment",
-    "href": "ethics.html#assessment",
-    "title": "Ethics Presentations",
-    "section": "Assessment",
-    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nPresentation\n10%\n\n\nEngagement in the discussions of other presentations\n5%"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#configuring-git",
-    "href": "slides/week01-git-basics.html#configuring-git",
-    "title": "Git Basics",
-    "section": "Configuring Git",
-    "text": "Configuring Git\n$ git --version\n$ git config --global user.name \"Jordan Lee\"\n$ git config --global user.email \"jordan.lee@example.org\"\n\ngit --version checks that Git is installed.\nThe two git config commands set the author’s name and email.\nGit records this name and email in every commit.\n--global applies the setting to every repository on the computer, so these commands are run once."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#creating-a-repository",
-    "href": "slides/week01-git-basics.html#creating-a-repository",
-    "title": "Git Basics",
-    "section": "Creating a Repository",
-    "text": "Creating a Repository\n$ git init -b main\nInitialized empty Git repository in ~/kitbook-practice/.git/\n\ngit init turns the current folder into a repository by creating the hidden .git folder.\n-b main names the first branch main. Branches are introduced on Friday.\n\nWorking directory.gitignore untrackedREADME.md untrackedkitbook.py untrackedresources.csv untracked→Staging areaEmpty→RepositoryNo commits yet"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#reading-the-output-of-git-status",
-    "href": "slides/week01-git-basics.html#reading-the-output-of-git-status",
-    "title": "Git Basics",
-    "section": "Reading the Output of git status",
-    "text": "Reading the Output of git status\n$ git status\nOn branch main\n\nNo commits yet\n\nUntracked files:\n  (use \"git add &lt;file&gt;...\" to include in what will be committed)\n    .gitignore\n    README.md\n    kitbook.py\n    resources.csv\n\nnothing added to commit but untracked files present (use \"git add\" to track)\n\nUntracked file: a file in the working directory that Git does not record yet.\ngit status also suggests the next command, here git add."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#recording-the-first-commit",
-    "href": "slides/week01-git-basics.html#recording-the-first-commit",
-    "title": "Git Basics",
-    "section": "Recording the First Commit",
-    "text": "Recording the First Commit\n$ git add .\n$ git commit -m \"Add starting files\"\n[main (root-commit) 2e35885] Add starting files\n 4 files changed, 81 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 README.md\n create mode 100644 kitbook.py\n create mode 100644 resources.csv\n\ngit add . stages every change in the current folder. The dot means “this folder”.\ngit commit -m records the staged changes. The text after -m is the commit message."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#state-after-the-first-commit",
-    "href": "slides/week01-git-basics.html#state-after-the-first-commit",
-    "title": "Git Basics",
-    "section": "State After the First Commit",
-    "text": "State After the First Commit\nWorking directory.gitignoreREADME.mdkitbook.pyresources.csv→Staging areaEmpty→Repository2e35885 Add starting files\n\nThe repository now holds one commit, 2e35885, containing all four files.\nThe working directory matches that commit, and the staging area is empty."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#changing-a-file",
-    "href": "slides/week01-git-basics.html#changing-a-file",
-    "title": "Git Basics",
-    "section": "Changing a File",
-    "text": "Changing a File\n\nA line for handheld radio set 4 is added to resources.csv in an editor.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   resources.csv\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\n\nChanges not staged for commit lists changes that exist only in the working directory.\n\nWorking directoryresources.csv changed→Staging areaEmpty→Repository2e35885 Add starting files"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#viewing-uncommitted-changes",
-    "href": "slides/week01-git-basics.html#viewing-uncommitted-changes",
-    "title": "Git Basics",
-    "section": "Viewing Uncommitted Changes",
-    "text": "Viewing Uncommitted Changes\n\nDiff: a listing of the lines that differ between two versions of a file.\n\n$ git diff\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..e0f0462 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n\nA line starting with + was added. A line starting with - was removed.\nLines without a sign are unchanged and are shown for context."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#staging-a-change",
-    "href": "slides/week01-git-basics.html#staging-a-change",
-    "title": "Git Basics",
-    "section": "Staging a Change",
-    "text": "Staging a Change\n$ git status\nOn branch main\nChanges to be committed:\n  (use \"git restore --staged &lt;file&gt;...\" to unstage)\n    modified:   resources.csv\n\ngit add resources.csv moved the change to the staging area.\nChanges to be committed is how git status lists the staging area.\ngit diff --staged shows the staged lines, in the same format as git diff.\n\nWorking directoryEmpty→Staging arearesources.csv staged→Repository2e35885 Add starting files"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#committing-the-staged-change",
-    "href": "slides/week01-git-basics.html#committing-the-staged-change",
-    "title": "Git Basics",
-    "section": "Committing the Staged Change",
-    "text": "Committing the Staged Change\n$ git commit -m \"Add handheld radio set 4\"\n[main 4596de3] Add handheld radio set 4\n 1 file changed, 1 insertion(+)\n\nThe commit received the identifier 4596de3.\nThe working directory now matches the latest commit, and the staging area is empty again.\n\nWorking directoryEmpty→Staging areaEmpty→Repository4596de3 Add handheld radio set 42e35885 Add starting files"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#two-changes-in-the-working-directory",
-    "href": "slides/week01-git-basics.html#two-changes-in-the-working-directory",
-    "title": "Git Basics",
-    "section": "Two Changes in the Working Directory",
-    "text": "Two Changes in the Working Directory\n\nTwo unrelated changes are waiting. Each should be recorded in its own commit, so that each commit contains one complete change.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   README.md\n    modified:   resources.csv\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\nWorking directoryREADME.md changedresources.csv changed→Staging areaEmpty→Repository4596de3 Add handheld radio set 42e35885 Add starting files"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#removing-a-change-from-the-staging-area",
-    "href": "slides/week01-git-basics.html#removing-a-change-from-the-staging-area",
-    "title": "Git Basics",
-    "section": "Removing a Change from the Staging Area",
-    "text": "Removing a Change from the Staging Area\n$ git status\nOn branch main\nChanges to be committed:\n  (use \"git restore --staged &lt;file&gt;...\" to unstage)\n    modified:   README.md\n\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   resources.csv\n\nHere README.md was staged first by mistake.\n\n$ git restore --staged README.md\n\ngit restore --staged moves the change back to the working directory. The change itself is kept."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#recording-the-two-changes-separately",
-    "href": "slides/week01-git-basics.html#recording-the-two-changes-separately",
-    "title": "Git Basics",
-    "section": "Recording the Two Changes Separately",
-    "text": "Recording the Two Changes Separately\n$ git add resources.csv\n$ git commit -m \"Add portable projector 2\"\n[main d1f2e79] Add portable projector 2\n 1 file changed, 1 insertion(+)\n$ git add README.md\n$ git commit -m \"Document the resource code format\"\n[main 0b0e357] Document the resource code format\n 1 file changed, 2 insertions(+)\nWorking directoryEmpty→Staging areaEmpty→Repository0b0e357 Document the resource code formatd1f2e79 Add portable projector 24596de3 Add handheld radio set 42e35885 Add starting files"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#viewing-the-history",
-    "href": "slides/week01-git-basics.html#viewing-the-history",
-    "title": "Git Basics",
-    "section": "Viewing the History",
-    "text": "Viewing the History\n$ git log --oneline\n0b0e357 Document the resource code format\nd1f2e79 Add portable projector 2\n4596de3 Add handheld radio set 4\n2e35885 Add starting files\n\ngit log --oneline lists one commit per line, newest first.\ngit log without --oneline also shows the author and date of each commit:\n\n$ git log -n 1\ncommit 0b0e357f752f5467f3c682e70494d9e8674bb221\nAuthor: Jordan Lee &lt;jordan.lee@example.org&gt;\nDate:   Thu Jan 14 13:28:00 2027 -0500\n\n    Document the resource code format"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#viewing-one-commit",
-    "href": "slides/week01-git-basics.html#viewing-one-commit",
-    "title": "Git Basics",
-    "section": "Viewing One Commit",
-    "text": "Viewing One Commit\n$ git show 4596de3\ncommit 4596de3c1d41f0e429e05085e6c58d8f1a3f3ada\nAuthor: Jordan Lee &lt;jordan.lee@example.org&gt;\nDate:   Thu Jan 14 13:14:00 2027 -0500\n\n    Add handheld radio set 4\n\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..e0f0462 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n\ngit show displays a commit’s details followed by the diff it introduced."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#viewing-an-earlier-version-of-a-file",
-    "href": "slides/week01-git-basics.html#viewing-an-earlier-version-of-a-file",
-    "title": "Git Basics",
-    "section": "Viewing an Earlier Version of a File",
-    "text": "Viewing an Earlier Version of a File\n$ git show 2e35885:resources.csv\ncode,name,type\nVEH-01,Light utility vehicle 1,vehicle\nVEH-02,Light utility vehicle 2,vehicle\nRM-101,Briefing room A,room\nRAD-01,Handheld radio set 1,equipment\nRAD-02,Handheld radio set 2,equipment\nRAD-03,Handheld radio set 3,equipment\nPRJ-01,Portable projector 1,equipment\n\ngit show 2e35885:resources.csv prints the file as it was in commit 2e35885.\nThe working directory does not change."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#comparing-two-commits",
-    "href": "slides/week01-git-basics.html#comparing-two-commits",
-    "title": "Git Basics",
-    "section": "Comparing Two Commits",
-    "text": "Comparing Two Commits\n$ git diff 2e35885 HEAD -- resources.csv\ndiff --git a/resources.csv b/resources.csv\nindex d7cdf1b..b0f965f 100644\n--- a/resources.csv\n+++ b/resources.csv\n@@ -6,3 +6,5 @@ RAD-01,Handheld radio set 1,equipment\n RAD-02,Handheld radio set 2,equipment\n RAD-03,Handheld radio set 3,equipment\n PRJ-01,Portable projector 1,equipment\n+RAD-04,Handheld radio set 4,equipment\n+PRJ-02,Portable projector 2,equipment\n\ngit diff 2e35885 HEAD compares the first commit with the latest one.\nHEAD is Git’s name for the latest commit.\n-- resources.csv limits the comparison to one file."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#restoring-an-earlier-version-of-a-file",
-    "href": "slides/week01-git-basics.html#restoring-an-earlier-version-of-a-file",
-    "title": "Git Basics",
-    "section": "Restoring an Earlier Version of a File",
-    "text": "Restoring an Earlier Version of a File\n\nThe unit no longer has portable projector 2, so resources.csv should return to its version in commit 4596de3.\n\n$ git restore --source=4596de3 resources.csv\n$ git add resources.csv\n$ git commit -m \"Remove portable projector 2, which the unit no longer has\"\n[main f49635c] Remove portable projector 2, which the unit no longer has\n 1 file changed, 1 deletion(-)\n\ngit restore --source copies the earlier version into the working directory. The change is then staged and committed as usual.\nThe history keeps every commit. Restoring adds a new commit and deletes nothing."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#an-unwanted-change",
-    "href": "slides/week01-git-basics.html#an-unwanted-change",
-    "title": "Git Basics",
-    "section": "An Unwanted Change",
-    "text": "An Unwanted Change\n\nA line in kitbook.py was deleted by mistake.\n\n$ git status\nOn branch main\nChanges not staged for commit:\n  (use \"git add &lt;file&gt;...\" to update what will be committed)\n  (use \"git restore &lt;file&gt;...\" to discard changes in working directory)\n    modified:   kitbook.py\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\nWorking directorykitbook.py changed→Staging areaEmpty→Repositoryf49635c Remove portable projector 2, ...…"
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#undoing-an-uncommitted-change",
-    "href": "slides/week01-git-basics.html#undoing-an-uncommitted-change",
-    "title": "Git Basics",
-    "section": "Undoing an Uncommitted Change",
-    "text": "Undoing an Uncommitted Change\n$ git restore kitbook.py\n$ git status\nOn branch main\nnothing to commit, working tree clean\n\ngit restore kitbook.py returns the file to its version in the latest commit.\nThe discarded change cannot be recovered, because it was never committed.\nWorking tree is Git’s name for the working directory."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#writing-commit-messages",
-    "href": "slides/week01-git-basics.html#writing-commit-messages",
-    "title": "Git Basics",
-    "section": "Writing Commit Messages",
-    "text": "Writing Commit Messages\n\nOne question separates a useful message from a poor one: does the message say what changed and why?\n\n\n\n\n\n\n\n\nPoor message\nUseful message\n\n\n\n\nupdate\nAdd handheld radio set 4\n\n\nfix stuff\nReject bookings that end before they start\n\n\nchanges\nRemove portable projector 2, which the unit no longer has\n\n\n\n\nThe first line is a short summary, written as a command: “Add”, not “Added”.\nThe reason is added when it is not obvious from the change itself."
-  },
-  {
-    "objectID": "slides/week01-git-basics.html#lab-tasks",
-    "href": "slides/week01-git-basics.html#lab-tasks",
-    "title": "Git Basics",
-    "section": "Lab Tasks",
-    "text": "Lab Tasks\n\n\n\nPart\nContent\n\n\n\n\nB\nRecording changes\n\n\nC\nOne change per commit\n\n\nD\nReturning to earlier versions\n\n\nE\nFiles that Git ignores\n\n\nCheck-off\nHistory and two questions at the computer\n\n\n\n\nInstructions: Lab 1 on the course site"
-  },
-  {
-    "objectID": "company.html",
-    "href": "company.html",
-    "title": "Limestone Software",
-    "section": "",
-    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
-  },
-  {
-    "objectID": "company.html#the-product",
-    "href": "company.html#the-product",
-    "title": "Limestone Software",
-    "section": "",
-    "text": "Kitbook lets members of a unit book shared resources such as vehicles, rooms and equipment. Approvers accept or refuse requests. Kitbook also tracks when an item is issued, returned or taken out of service for maintenance."
-  },
-  {
-    "objectID": "company.html#roles",
-    "href": "company.html#roles",
-    "title": "Limestone Software",
-    "section": "Roles",
-    "text": "Roles\n\n\n\n\n\n\n\nRole\nHeld by\n\n\n\n\nClient and engineering manager\nDr. El Mezouar\n\n\nEngineer: bookings and availability\nTo be assigned in week 3\n\n\nEngineer: approvals and access control\nTo be assigned in week 3\n\n\nEngineer: inventory, maintenance and audit\nTo be assigned in week 3\n\n\nTech lead\nRotates each sprint\n\n\n\nThe tech lead plans the sprint with the team and merges approved pull requests."
-  },
-  {
-    "objectID": "company.html#sprints",
-    "href": "company.html#sprints",
-    "title": "Limestone Software",
-    "section": "Sprints",
-    "text": "Sprints\nA sprint is a fixed period in which the team delivers a set of agreed changes.\n\n\n\nSprint\nWeeks\nPlanning\nReview\n\n\n\n\n1\n4–5\nFriday, February 5\nFriday, February 12\n\n\n2\n6–8\nFriday, February 12\nFriday, March 12\n\n\n3\n9–11\nFriday, March 12\nThursday, April 1\n\n\n4\n11–13\nThursday, April 1\nFinal release Thursday, April 15"
-  },
-  {
-    "objectID": "company.html#workflow-rules",
-    "href": "company.html#workflow-rules",
-    "title": "Limestone Software",
-    "section": "Workflow Rules",
-    "text": "Workflow Rules\nThese rules apply from week 3, when the team starts work on Kitbook.\n\nEvery change starts as an issue with a written specification and acceptance criteria.\nEvery change is made on a branch and merged through a pull request.\nNo one pushes directly to main.\nA pull request is merged only when:\n\nall tests pass in continuous integration,\nthe AI reviewer’s comments are answered or dismissed with a reason,\none teammate has approved it.\n\nEach engineer is responsible for every line they merge, including lines written by a coding agent."
-  },
-  {
-    "objectID": "company.html#friday-sessions",
-    "href": "company.html#friday-sessions",
-    "title": "Limestone Software",
-    "section": "Friday Sessions",
-    "text": "Friday Sessions\n\n\n\n\n\n\n\nSession\nContent\n\n\n\n\nSprint planning\nThe client presents requests as issues. The team selects and estimates the sprint’s work. Each engineer writes the specification for a first issue.\n\n\nSprint review\nThe team demonstrates the release. Each engineer walks through one of their merged pull requests. The team holds a retrospective and records its process decisions."
-  },
-  {
     "objectID": "labs/lab01.html",
     "href": "labs/lab01.html",
     "title": "Lab 1: Git Basics",
     "section": "",
-    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
+    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
   },
   {
     "objectID": "labs/lab01.html#overview",
     "href": "labs/lab01.html#overview",
     "title": "Lab 1: Git Basics",
     "section": "",
-    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
+    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
   },
   {
     "objectID": "labs/lab01.html#part-a-setup",
@@ -530,5 +495,40 @@
     "title": "CSE362 Software Engineering and Professional Practice",
     "section": "Tools",
     "text": "Tools\n\n\n\n\n\n\n\nTool\nUse\n\n\n\n\nGit and GitHub\nVersion control, pull requests, code review, continuous integration\n\n\nClaude Code\nCoding agent used for AI-assisted development\n\n\nSlack\nTeam communication\n\n\nPython and Flask\nLanguage and web framework of Kitbook"
+  },
+  {
+    "objectID": "ethics.html",
+    "href": "ethics.html",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#format",
+    "href": "ethics.html#format",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#requirements",
+    "href": "ethics.html#requirements",
+    "title": "Ethics Presentations",
+    "section": "Requirements",
+    "text": "Requirements\nA presentation:\n\nanalyzes one or more real cases,\nidentifies the ethical issue clearly,\nlinks the analysis to recognized principles or a professional code, such as the ACM Code of Ethics."
+  },
+  {
+    "objectID": "ethics.html#topics",
+    "href": "ethics.html#topics",
+    "title": "Ethics Presentations",
+    "section": "Topics",
+    "text": "Topics\nThe list of topics will be published later in the term. Each student then chooses a topic, which the instructor approves."
+  },
+  {
+    "objectID": "ethics.html#assessment",
+    "href": "ethics.html#assessment",
+    "title": "Ethics Presentations",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nPresentation\n10%\n\n\nEngagement in the discussions of other presentations\n5%"
   }
 ]
