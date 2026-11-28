@@ -5,11 +5,11 @@ title: "Schedule"
 Classes start on Monday, January 11 and end on Friday, April 16.
 Reading week is February 15–19.
 There is no class on Friday, March 26 (Good Friday).
-Topics with a link open their slides or lab instructions. All published materials are also listed on the [Slides](slides.qmd) and [Labs](labs/index.qmd) pages.
+Each session lists its materials once they are published: Slides, and a Lab or Exercise when the session has one. All published materials are also listed on the [Slides](slides.qmd) and [Labs](labs/index.qmd) pages.
 
 | Week | Tuesday lecture | Thursday lab | Friday session |
 |---|---|---|---|
-| 1 (Jan 12–15) | [Course and company introduction](slides/week01-course-introduction.qmd) | [Git basics: commits, history, diffs](labs/lab01.qmd) | [Branches and merges](labs/week01-friday.qmd) |
+| 1 (Jan 12–15) | Course and company introduction<br>[Slides](slides/week01-course-introduction.qmd) | Git basics: commits, history, diffs<br>[Slides](slides/week01-git-basics.qmd) · [Lab](labs/lab01.qmd) | Branches and merges<br>[Slides](slides/week01-branches.qmd) · [Exercise](labs/week01-friday.qmd) |
 | 2 (Jan 19–22) | Remote repositories and GitHub | Pull requests and code review in the practice repository | Merge conflicts; fixing a pull request that fails CI |
 | 3 (Jan 26–29) | Professional workflow: issues, branch protection, CI; agent context | Onboarding to Kitbook | AI-assisted development: coding agents, specifications |
 | 4 (Feb 2–5) | Requirements: user stories, acceptance criteria; knowledge persistence | Coding agent setup; first agent-assisted bug fix | Sprint 1 planning |

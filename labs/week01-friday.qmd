@@ -307,7 +307,7 @@ Users have booked a resource for one day too few, because the help text does not
 
 ## Check-off
 
-Before leaving, each student shows the output of `git log --oneline --graph` to the instructor.
+Before leaving, show the instructor the output of `git log --oneline --graph`.
 After Thursday's commits, the history contains these commits, from oldest to newest:
 
 1. The search command
@@ -315,12 +315,8 @@ After Thursday's commits, the history contains these commits, from oldest to new
 3. The merge commit that joins the two lines
 4. The answers to the Friday questions
 
-The instructor reads `answers-friday.md` and then asks two short questions at the computer, such as:
-
-- Which branch is in use right now, and how can you tell?
-- Why did one merge create a new commit and the other did not?
-- What happens to the files on disk when you switch branches?
-- After a branch is deleted, how would you find the commits that were made on it?
+The instructor will read `answers-friday.md` and ask two short questions at the computer.
+Be prepared to explain the commands you ran in this exercise and what each one did.
 
 ## Extension (optional)
 

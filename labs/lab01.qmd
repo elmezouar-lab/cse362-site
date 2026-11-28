@@ -280,8 +280,8 @@ The version of `resources.csv` in the first commit has the right content.
 
 ## Check-off
 
-Before leaving, each student shows the output of `git log --oneline` to the instructor.
-The history contains these commits, in this order, with each student's own messages:
+Before leaving, show the instructor the output of `git log --oneline`.
+The history contains these commits, in this order, with your own messages:
 
 1. Add starting files
 2. Add GPS receiver 1
@@ -291,12 +291,8 @@ The history contains these commits, in this order, with each student's own messa
 6. The removal of GPS receiver 1
 7. The answers to the lab questions
 
-The instructor reads `answers.md` and then asks two short questions at the computer, such as:
-
-- Which commit added the date check, and how did you find it?
-- What is in the staging area right now, and how can you tell?
-- What is the difference between `git diff` and `git diff --staged`?
-- How would you see `resources.csv` as it was after the GPS receiver was added?
+The instructor will read `answers.md` and ask two short questions at the computer.
+Be prepared to explain the commands you ran in this lab and what each one did.
 
 ## Extension (optional)
 
