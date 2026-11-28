@@ -1,0 +1,5 @@
+$ git switch -c add-rooms
+$ git add resources.csv
+$ git commit -m "Add briefing room B and the simulation lab"
+[add-rooms f195153] Add briefing room B and the simulation lab
+ 1 file changed, 2 insertions(+)

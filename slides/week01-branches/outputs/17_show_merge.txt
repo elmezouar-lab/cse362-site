@@ -1,0 +1,7 @@
+$ git show --no-patch HEAD
+commit c8fdd1b694c07f1b5efe20423a5f8b7ad9760876 (HEAD -> main)
+Merge: f195153 4704444
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Fri Jan 15 10:21:00 2027 -0500
+
+    Merge branch 'fix-help-text'

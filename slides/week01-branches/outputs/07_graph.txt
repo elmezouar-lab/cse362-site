@@ -1,0 +1,4 @@
+$ git log --oneline --graph --all
+* ff8d43a (add-search) Add a search command
+* 5bd4f8a (HEAD -> main) Add handheld radio set 4
+* e3406c7 Add starting files

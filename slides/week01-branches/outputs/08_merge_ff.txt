@@ -1,0 +1,5 @@
+$ git merge add-search
+Updating 5bd4f8a..ff8d43a
+Fast-forward
+ kitbook.py | 10 ++++++++++
+ 1 file changed, 10 insertions(+)

@@ -1,0 +1,2 @@
+$ git branch -d add-search
+Deleted branch add-search (was ff8d43a).

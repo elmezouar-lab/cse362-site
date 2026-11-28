@@ -1,0 +1,6 @@
+$ git switch main
+$ git switch -c fix-help-text
+$ git add kitbook.py
+$ git commit -m "Explain that the end date is the last day of the booking"
+[fix-help-text 4704444] Explain that the end date is the last day of the booking
+ 1 file changed, 1 insertion(+)

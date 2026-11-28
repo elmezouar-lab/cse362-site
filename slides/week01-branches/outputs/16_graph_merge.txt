@@ -1,0 +1,9 @@
+$ git log --oneline --graph --all
+*   c8fdd1b (HEAD -> main) Merge branch 'fix-help-text'
+|\  
+| * 4704444 (fix-help-text) Explain that the end date is the last day of the booking
+* | f195153 (add-rooms) Add briefing room B and the simulation lab
+|/  
+* ff8d43a Add a search command
+* 5bd4f8a Add handheld radio set 4
+* e3406c7 Add starting files

@@ -1,0 +1,5 @@
+$ python3 kitbook.py search radio
+RAD-01   equipment  Handheld radio set 1
+RAD-02   equipment  Handheld radio set 2
+RAD-03   equipment  Handheld radio set 3
+RAD-04   equipment  Handheld radio set 4

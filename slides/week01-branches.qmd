@@ -1,0 +1,348 @@
+---
+title: "Branches and Merges"
+subtitle: "CSE362 Software Engineering and Professional Practice — Week 1 Company Session"
+---
+
+## Working on Two Changes at Once
+
+- Two developers change Kitbook in the same week.
+  - One adds a new feature, which takes several days.
+  - The other fixes a small error in the help text.
+- The fix should reach users without waiting for the unfinished feature.
+- Meanwhile, the shared version of the code must keep working at every moment.
+- Git supports this situation with branches.
+
+## Branch
+
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- *Branch*: a named line of development. Technically, a branch is a label that points to one commit.
+- `main` is the branch created by `git init`. It holds the shared, working version of the project.
+- *HEAD*: Git's marker for the branch currently in use. A new commit is added to that branch.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -60 480 120" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(107.5,0)"><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><rect x="120.21000000000001" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text></g></svg>
+```
+:::
+::::
+
+## Creating and Switching to a Branch
+
+```{.text}
+$ git switch -c add-search
+Switched to a new branch 'add-search'
+```
+
+```{.text}
+$ git branch
+* add-search
+  main
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- `git switch -c add-search` creates the branch `add-search` and switches to it.
+- `git branch` lists the branches. The `*` marks the branch in use.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 150" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(107.5,0)"><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><line x1="195" y1="-56" x2="195" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><rect x="84.87" y="-52" width="220.26" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → add-search</text><rect x="161.44" y="-84" width="67.12" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">main</text></g></svg>
+```
+:::
+::::
+
+## Committing on a Branch
+
+```{.text}
+$ git add kitbook.py
+$ git commit -m "Add a search command"
+[add-search ff8d43a] Add a search command
+ 1 file changed, 10 insertions(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- The new commit is added to `add-search` only.
+- The label `add-search` moves to the new commit. The label `main` stays where it was.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 150" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(45.0,0)"><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><line x1="320" y1="-56" x2="320" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M195,0 C257.5,0 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><circle cx="320" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="320" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><rect x="161.44" y="-52" width="67.12" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">main</text><rect x="209.87" y="-84" width="220.26" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="320" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → add-search</text></g></svg>
+```
+:::
+::::
+
+## Running the Branch Version
+
+```{.text}
+$ python3 kitbook.py search radio
+RAD-01   equipment  Handheld radio set 1
+RAD-02   equipment  Handheld radio set 2
+RAD-03   equipment  Handheld radio set 3
+RAD-04   equipment  Handheld radio set 4
+```
+
+
+- On `add-search`, the program has the new `search` command.
+- The command prints every resource whose name contains the search word.
+
+
+## Switching Back to main
+
+```{.text}
+$ git switch main
+Switched to branch 'main'
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- `git switch main` moves HEAD to `main`.
+- Git also changes the files on disk to their version in the commit that `main` points to.
+- The commit on `add-search` is unchanged. Switching back to `add-search` restores its version of the files.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 150" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(45.0,0)"><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><line x1="320" y1="-56" x2="320" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M195,0 C257.5,0 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><circle cx="320" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="320" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><rect x="120.21000000000001" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text><rect x="251.1" y="-84" width="137.8" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="320" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">add-search</text></g></svg>
+```
+:::
+::::
+
+## Running the main Version
+
+```{.text}
+$ python3 kitbook.py search radio
+Kitbook practice program.
+
+Usage:
+    python kitbook.py list
+    python kitbook.py book CODE START END PURPOSE
+
+Dates use the format YYYY-MM-DD, for example 2027-01-20.
+```
+
+
+- On `main`, `kitbook.py` has no `search` command yet, so the program prints its usage text.
+
+
+## Viewing All Branches
+
+```{.text}
+$ git log --oneline --graph --all
+* ff8d43a (add-search) Add a search command
+* 5bd4f8a (HEAD -> main) Add handheld radio set 4
+* e3406c7 Add starting files
+```
+
+
+- `--graph` draws the lines between commits.
+- `--all` includes every branch, not only the branch in use.
+- The names in brackets show where each branch label points.
+
+
+## Fast-Forward Merge
+
+```{.text}
+$ git merge add-search
+Updating 5bd4f8a..ff8d43a
+Fast-forward
+ kitbook.py | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- *Merge*: combining the commits of another branch into the branch in use.
+- `main` had no new commits since `add-search` started, so Git only moves the label `main` forward.
+- *Fast-forward*: a merge that creates no new commit.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 150" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(45.0,0)"><line x1="320" y1="-24" x2="320" y2="-15" stroke="#999" stroke-width="2"/><line x1="320" y1="-56" x2="320" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M195,0 C257.5,0 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><circle cx="320" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="320" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><rect x="245.21" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="320" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text><rect x="251.1" y="-84" width="137.8" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="320" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">add-search</text></g></svg>
+```
+:::
+::::
+
+## Deleting a Merged Branch
+
+```{.text}
+$ git branch -d add-search
+Deleted branch add-search (was ff8d43a).
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- `git branch -d` deletes only the label. The commits stay in the history of `main`.
+- Git refuses to delete with `-d` a branch whose commits are not merged yet.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -60 480 120" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(45.0,0)"><line x1="320" y1="-24" x2="320" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M195,0 C257.5,0 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">e3406c7</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">5bd4f8a</text><circle cx="320" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="320" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><rect x="245.21" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="320" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text></g></svg>
+```
+:::
+::::
+
+## A Branch for New Rooms
+
+```{.text}
+$ git switch -c add-rooms
+$ git add resources.csv
+$ git commit -m "Add briefing room B and the simulation lab"
+[add-rooms f195153] Add briefing room B and the simulation lab
+ 1 file changed, 2 insertions(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- The branch `add-rooms` starts from the commit that `main` points to.
+- Its commit changes `resources.csv` only.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 150" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(107.5,0)"><line x1="70" y1="-24" x2="70" y2="-15" stroke="#999" stroke-width="2"/><line x1="195" y1="-56" x2="195" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">f195153</text><rect x="36.44" y="-52" width="67.12" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="70" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">main</text><rect x="90.76" y="-84" width="208.48" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → add-rooms</text></g></svg>
+```
+:::
+::::
+
+## A Branch for the Help Text
+
+```{.text}
+$ git switch main
+$ git switch -c fix-help-text
+$ git add kitbook.py
+$ git commit -m "Explain that the end date is the last day of the booking"
+[fix-help-text 4704444] Explain that the end date is the last day of the booking
+ 1 file changed, 1 insertion(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- `fix-help-text` also starts from the commit that `main` points to.
+- Its commit changes `kitbook.py` only.
+- The two branches now each have a commit that the other does not have.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -60 480 228" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(107.5,0)"><line x1="70" y1="-24" x2="70" y2="-15" stroke="#999" stroke-width="2"/><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M70,0 C132.5,0 132.5,80 195,80" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">f195153</text><circle cx="195" cy="80" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="120" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">4704444</text><rect x="36.44" y="-52" width="67.12" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="70" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">main</text><rect x="131.99" y="-52" width="126.02" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">add-rooms</text><rect x="67.2" y="134" width="255.6" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="154" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → fix-help-text</text></g></svg>
+```
+:::
+::::
+
+## Merging the First Branch
+
+```{.text}
+$ git switch main
+$ git merge add-rooms
+Updating ff8d43a..f195153
+Fast-forward
+ resources.csv | 2 ++
+ 1 file changed, 2 insertions(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- `main` had not moved, so this merge is a fast-forward too.
+- `main` now contains the new rooms, but not the help-text fix.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -90 480 258" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(107.5,0)"><line x1="195" y1="-24" x2="195" y2="-15" stroke="#999" stroke-width="2"/><line x1="195" y1="-56" x2="195" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M70,0 C132.5,0 132.5,80 195,80" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">f195153</text><circle cx="195" cy="80" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="120" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">4704444</text><rect x="120.21000000000001" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="195" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text><rect x="131.99" y="-84" width="126.02" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="-64" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">add-rooms</text><rect x="108.43" y="134" width="173.14" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="154" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">fix-help-text</text></g></svg>
+```
+:::
+::::
+
+## Merge Commit
+
+```{.text}
+$ git merge --no-edit fix-help-text
+Merge made by the 'ort' strategy.
+ kitbook.py | 1 +
+ 1 file changed, 1 insertion(+)
+```
+
+:::: {.columns}
+::: {.column width="52%"}
+
+- Each branch has a commit the other does not have, so a fast-forward is not possible.
+- Git records a *merge commit*: a commit with two parents.
+- `--no-edit` keeps the default commit message.
+
+:::
+::: {.column width="48%"}
+```{=html}
+<svg viewBox="0 -60 480 228" class="cgraph" xmlns="http://www.w3.org/2000/svg"><g transform="translate(45.0,0)"><line x1="320" y1="-24" x2="320" y2="-15" stroke="#999" stroke-width="2"/><path d="M70,0 C132.5,0 132.5,0 195,0" stroke="#888" stroke-width="3" fill="none"/><path d="M70,0 C132.5,0 132.5,80 195,80" stroke="#888" stroke-width="3" fill="none"/><path d="M195,0 C257.5,0 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><path d="M195,80 C257.5,80 257.5,0 320,0" stroke="#888" stroke-width="3" fill="none"/><circle cx="70" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="70" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">ff8d43a</text><circle cx="195" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">f195153</text><circle cx="195" cy="80" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="195" y="120" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">4704444</text><circle cx="320" cy="0" r="15" fill="#fff" stroke="#444" stroke-width="3"/><text x="320" y="40" text-anchor="middle" font-family="monospace" font-size="17" fill="#2b4a9c">c8fdd1b</text><rect x="108.43" y="134" width="173.14" height="28" rx="5" fill="#e9ecef" stroke="#999"/><text x="195" y="154" text-anchor="middle" font-family="monospace" font-size="19" fill="#222">fix-help-text</text><rect x="245.21" y="-52" width="149.57999999999998" height="28" rx="5" fill="#A6192E" stroke="#A6192E"/><text x="320" y="-32" text-anchor="middle" font-family="monospace" font-size="19" fill="#fff">HEAD → main</text></g></svg>
+```
+:::
+::::
+
+## Reading a Merge in the History
+
+```{.text}
+$ git log --oneline --graph --all
+*   c8fdd1b (HEAD -> main) Merge branch 'fix-help-text'
+|\  
+| * 4704444 (fix-help-text) Explain that the end date is the last day of the booking
+* | f195153 (add-rooms) Add briefing room B and the simulation lab
+|/  
+* ff8d43a Add a search command
+* 5bd4f8a Add handheld radio set 4
+* e3406c7 Add starting files
+```
+
+```{.text}
+$ git show --no-patch HEAD
+commit c8fdd1b694c07f1b5efe20423a5f8b7ad9760876 (HEAD -> main)
+Merge: f195153 4704444
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Fri Jan 15 10:21:00 2027 -0500
+
+    Merge branch 'fix-help-text'
+```
+
+
+- The line `Merge:` lists the two parents of the merge commit.
+
+
+## Naming Branches
+
+- One question separates a useful branch name from a poor one: does the name say what the work is?
+
+| Poor name | Useful name |
+|---|---|
+| test | add-search |
+| jordan | fix-help-text |
+| new-stuff | add-waitlist |
+
+- Names use lower case and hyphens, and describe one piece of work.
+- A branch is deleted after it is merged.
+
+## Exercise Tasks
+
+| Part | Content |
+|---|---|
+| A | A feature on a branch |
+| B | A fast-forward merge |
+| C | Two branches and a merge commit |
+| D | Reading the history and deleting branches |
+| Check-off | History graph, answers and two questions at the computer |
+
+- Instructions: [Week 1 Friday exercise on the course site](https://elmezouar-lab.github.io/cse362-site/labs/week01-friday.html)

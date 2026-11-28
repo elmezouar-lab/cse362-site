@@ -1,0 +1,6 @@
+$ git switch main
+$ git merge add-rooms
+Updating ff8d43a..f195153
+Fast-forward
+ resources.csv | 2 ++
+ 1 file changed, 2 insertions(+)

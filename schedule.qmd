@@ -9,7 +9,7 @@ Topics with a link open their slides or lab instructions. All published material
 
 | Week | Tuesday lecture | Thursday lab | Friday session |
 |---|---|---|---|
-| 1 (Jan 12–15) | [Course and company introduction](slides/week01-course-introduction.qmd) | [Git basics: commits, history, diffs](labs/lab01.qmd) | Branches and merges |
+| 1 (Jan 12–15) | [Course and company introduction](slides/week01-course-introduction.qmd) | [Git basics: commits, history, diffs](labs/lab01.qmd) | [Branches and merges](labs/week01-friday.qmd) |
 | 2 (Jan 19–22) | Remote repositories and GitHub | Pull requests and code review in the practice repository | Merge conflicts; fixing a pull request that fails CI |
 | 3 (Jan 26–29) | Professional workflow: issues, branch protection, CI; agent context | Onboarding to Kitbook | AI-assisted development: coding agents, specifications |
 | 4 (Feb 2–5) | Requirements: user stories, acceptance criteria; knowledge persistence | Coding agent setup; first agent-assisted bug fix | Sprint 1 planning |

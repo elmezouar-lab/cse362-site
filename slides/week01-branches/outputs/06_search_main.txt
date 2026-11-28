@@ -1,0 +1,9 @@
+$ python3 kitbook.py search radio
+Kitbook practice program.
+
+Usage:
+    python kitbook.py list
+    python kitbook.py book CODE START END PURPOSE
+
+Dates use the format YYYY-MM-DD, for example 2027-01-20.
+

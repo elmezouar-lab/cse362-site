@@ -1,0 +1,3 @@
+$ git branch -d add-rooms fix-help-text
+Deleted branch add-rooms (was f195153).
+Deleted branch fix-help-text (was 4704444).

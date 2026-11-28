@@ -1,0 +1,4 @@
+$ git add kitbook.py
+$ git commit -m "Add a search command"
+[add-search ff8d43a] Add a search command
+ 1 file changed, 10 insertions(+)

@@ -11,3 +11,4 @@ In a deck, the arrow keys move between slides, and the slide number appears at t
 |---|---|---|---|
 | 1 | Course and company introduction | [Open](slides/week01-course-introduction.qmd) | [HTML](slides/week01-course-introduction.html){download="week01-course-introduction.html"} · [PDF](slides/pdf/week01-course-introduction.pdf) |
 | 1 | Git basics (Thursday lab) | [Open](slides/week01-git-basics.qmd) | [HTML](slides/week01-git-basics.html){download="week01-git-basics.html"} · [PDF](slides/pdf/week01-git-basics.pdf) |
+| 1 | Branches and merges (Friday session) | [Open](slides/week01-branches.qmd) | [HTML](slides/week01-branches.html){download="week01-branches.html"} · [PDF](slides/pdf/week01-branches.pdf) |

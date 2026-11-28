@@ -1,0 +1,333 @@
+---
+title: "Week 1 Friday Exercise: Branches and Merges"
+subtitle: "Week 1 · Friday company session"
+---
+
+## Overview
+
+In this exercise, each student develops two features and one fix on separate branches, then merges them into `main`.
+The work continues in the `kitbook-practice` repository from Thursday's lab.
+All work happens on the student's own computer.
+
+Slides for this session: [Branches and Merges](../slides/week01-branches.qmd).
+
+| Part | Content | Time |
+|---|---|---|
+| A | A feature on a branch | 20 min |
+| B | A fast-forward merge | 10 min |
+| C | Two branches and a merge commit | 25 min |
+| D | Reading the history and deleting branches | 10 min |
+| Check-off | History graph, answers and two questions at the computer | 15 min |
+
+### Questions
+
+Eight questions appear in the parts below.
+Each answer goes in a new file named `answers-friday.md` in the `kitbook-practice` folder, and is a sentence or two long.
+Some questions ask for a prediction: the prediction is written down before the command is run, then checked.
+The file is committed at the end of the exercise (see "Recording the Answers").
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Branch | A named line of development; technically, a label that points to one commit |
+| `main` | The branch created by `git init`, which holds the shared, working version |
+| `HEAD` | Git's marker for the branch currently in use; a new commit is added to that branch |
+| Merge | Combining the commits of another branch into the branch in use |
+| Fast-forward | A merge that only moves the branch label forward and creates no new commit |
+| Merge commit | A commit with two parents, created when both branches have new commits |
+
+### New commands
+
+| Command | Effect |
+|---|---|
+| `git switch -c NAME` | Creates the branch `NAME` at the current commit and switches to it |
+| `git switch NAME` | Switches to an existing branch and updates the files on disk to match it |
+| `git branch` | Lists the branches; `*` marks the branch in use |
+| `git merge NAME` | Merges the branch `NAME` into the branch in use |
+| `git log --oneline --graph --all` | Shows the commits of every branch, with the lines between them |
+| `git branch -d NAME` | Deletes the label `NAME` if its commits are already merged |
+
+## Before Starting
+
+1. Open a terminal in the `kitbook-practice` folder from Thursday's lab.
+2. Check that the repository is in a clean state:
+
+    ```
+    git status
+    git log --oneline
+    ```
+
+    `git status` reports "nothing to commit, working tree clean", and the history ends with the commit of Thursday's answers.
+    If `git status` lists changed files, commit them or ask the instructor before continuing.
+
+On macOS, the commands in this exercise use `python`. If the terminal reports that `python` is not found, use `python3` instead.
+
+## Part A: A Feature on a Branch
+
+The unit wants to find resources by name, for example every radio.
+The feature is developed on its own branch, so that `main` keeps working while the feature is unfinished.
+
+### A1. Create the branch
+
+1. Create a branch named `add-search` and switch to it:
+
+    ```
+    git switch -c add-search
+    git branch
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 1.** Before running the next step, predict the output of `git log --oneline`: does it show the same commits as before, and which branch names appear on the first line, next to the newest commit? Then run `git log --oneline` to check.
+:::
+
+### A2. Add the search command
+
+1. Change `kitbook.py` so that `python kitbook.py search radio` prints every resource whose name contains the word "radio", ignoring upper and lower case.
+   The code below is one way to do it.
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## Code for the search command
+
+Add this function above the function `book`:
+
+```python
+def search(word):
+    for resource in load_resources():
+        if word.lower() in resource["name"].lower():
+            print(f"{resource['code']:<8} {resource['type']:<10} {resource['name']}")
+```
+
+In the function `main`, add these lines above the line `if args[:1] == ["book"]`:
+
+```python
+    if args[:1] == ["search"] and len(args) == 2:
+        search(args[1])
+        return 0
+```
+
+In the usage text at the top of the file, add the line `python kitbook.py search WORD` below the line for `list`.
+:::
+
+2. Test the command:
+
+    ```
+    python kitbook.py search radio
+    ```
+
+3. Commit the change on the branch:
+
+    ```
+    git add kitbook.py
+    git commit -m "Add a search command"
+    ```
+
+### A3. Switch back to main
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 2.** Before running the commands below, predict whether `search` will work on `main`. After running them, explain why the contents of `kitbook.py` changed although no file was edited.
+:::
+
+1. Switch to `main` and run the same command:
+
+    ```
+    git switch main
+    python kitbook.py search radio
+    ```
+
+2. View every branch:
+
+    ```
+    git log --oneline --graph --all
+    ```
+
+    The label `add-search` is on the newest commit, and `HEAD -> main` is one commit below it.
+
+## Part B: A Fast-Forward Merge
+
+The search feature is finished and tested, so it is merged into `main`.
+
+1. Check that `main` is the branch in use, then merge:
+
+    ```
+    git branch
+    git merge add-search
+    ```
+
+    The output contains the line `Fast-forward`.
+
+2. Check that `search` now works on `main`:
+
+    ```
+    python kitbook.py search radio
+    git log --oneline --graph --all
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 3.** Why was a fast-forward possible here? Answer in terms of the commits on `main` and on `add-search`.
+:::
+
+3. Delete the merged branch:
+
+    ```
+    git branch -d add-search
+    git branch
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 4.** After `git branch -d add-search`, is the commit "Add a search command" deleted? Which command shows the answer?
+:::
+
+## Part C: Two Branches and a Merge Commit
+
+Two changes are now developed at the same time: new rooms in `resources.csv`, and a clearer help text in `kitbook.py`.
+Both branches start from the same commit on `main`.
+Both branches are created and committed before either one is merged.
+
+### C1. A branch for the new rooms
+
+1. From `main`, create a branch named `add-rooms`:
+
+    ```
+    git switch main
+    git switch -c add-rooms
+    ```
+
+2. Add these two lines at the end of `resources.csv`, then save the file:
+
+    ```
+    RM-102,Briefing room B,room
+    RM-210,Simulation lab,room
+    ```
+
+3. Check the change with `python kitbook.py list room`, then commit:
+
+    ```
+    git add resources.csv
+    git commit -m "Add briefing room B and the simulation lab"
+    ```
+
+### C2. A branch for the help text
+
+Users have booked a resource for one day too few, because the help text does not say whether the end date is included.
+
+1. Switch back to `main` and create a branch named `fix-help-text`:
+
+    ```
+    git switch main
+    git switch -c fix-help-text
+    ```
+
+2. In the usage text at the top of `kitbook.py`, add this line below the line about the date format:
+
+    ```
+    The end date is the last day of the booking.
+    ```
+
+3. Check the change with `python kitbook.py`, which prints the usage text, then commit:
+
+    ```
+    git add kitbook.py
+    git commit -m "Explain that the end date is the last day of the booking"
+    ```
+
+4. View every branch:
+
+    ```
+    git log --oneline --graph --all
+    ```
+
+    The graph now splits into two lines after the commit labelled `main`.
+
+### C3. Merge both branches
+
+1. Switch to `main` and merge the rooms:
+
+    ```
+    git switch main
+    git merge add-rooms
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 5.** Before running the next step, predict whether merging `fix-help-text` will be a fast-forward or create a merge commit, and explain why.
+:::
+
+2. Merge the help text. The option `--no-edit` keeps the default commit message, so no editor opens.
+
+    ```
+    git merge --no-edit fix-help-text
+    ```
+
+3. Check that `main` now contains both changes:
+
+    ```
+    python kitbook.py list room
+    python kitbook.py
+    ```
+
+## Part D: Reading the History and Deleting Branches
+
+1. View the history and the newest commit:
+
+    ```
+    git log --oneline --graph --all
+    git show --no-patch HEAD
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 6.** How many parents does the newest commit have? Which line of which output shows them, and which branch did each parent come from?
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 7.** The two branches were merged without any problem. What about the two changes made this possible?
+:::
+
+2. Delete both merged branches:
+
+    ```
+    git branch -d add-rooms fix-help-text
+    git branch
+    ```
+
+    Only `main` remains.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 8.** The next feature lets a member join a waiting list for a resource that is already booked. Propose a branch name for this work and explain the choice in one sentence.
+:::
+
+## Recording the Answers
+
+1. Check that `answers-friday.md` contains an answer to each of the eight questions, numbered 1 to 8.
+2. Commit it on `main`:
+
+    ```
+    git add answers-friday.md
+    git commit -m "Add answers to the Friday questions"
+    ```
+
+## Check-off
+
+Before leaving, each student shows the output of `git log --oneline --graph` to the instructor.
+After Thursday's commits, the history contains these commits, from oldest to newest:
+
+1. The search command
+2. The new rooms and the help-text fix, on two lines of the graph
+3. The merge commit that joins the two lines
+4. The answers to the Friday questions
+
+The instructor reads `answers-friday.md` and then asks two short questions at the computer, such as:
+
+- Which branch is in use right now, and how can you tell?
+- Why did one merge create a new commit and the other did not?
+- What happens to the files on disk when you switch branches?
+- After a branch is deleted, how would you find the commits that were made on it?
+
+## Extension (optional)
+
+This extension shows what `git branch -d` protects against.
+
+1. Create a branch named `try-delete`, change any line of `README.md` and commit the change on the branch.
+2. Switch to `main` and run `git branch -d try-delete`.
+3. Read the message that Git prints.
+   Then explain, in `answers-friday.md`, what would be lost if Git deleted the branch, and why `git branch -D`, which deletes without this check, calls for care.
+4. Delete the branch with `git branch -D try-delete`. Its commit no longer appears in `git log --oneline --all`.

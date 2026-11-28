@@ -2,10 +2,11 @@
 title: "Labs"
 ---
 
-Lab instructions are added here before each Thursday lab.
+Lab instructions are added here before each Thursday lab. Exercises for Friday company sessions appear in the same table.
 
 | Week | Lab | Instructions |
 |---|---|---|
 | 1 | Git basics | [Lab 1](lab01.qmd) |
+| 1 | Branches and merges (Friday) | [Friday exercise](week01-friday.qmd) |
 | 2 | Pull requests and code review | In preparation |
 | 3 | Onboarding to Kitbook | In preparation |
