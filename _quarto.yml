@@ -12,7 +12,7 @@ website:
         text: Home
       - href: schedule.qmd
         text: Schedule
-      - href: slides/index.qmd
+      - href: slides.qmd
         text: Slides
       - href: labs/index.qmd
         text: Labs

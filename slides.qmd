@@ -1,0 +1,12 @@
+---
+title: "Slides"
+---
+
+Slides are added here before each session.
+Each deck opens in the browser.
+In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.
+
+| Week | Session | Slides |
+|---|---|---|
+| 1 | Course and company introduction | [Open](slides/week01-course-introduction.qmd) |
+| 1 | Git basics (Thursday lab) | [Open](slides/week01-git-basics.qmd) |
