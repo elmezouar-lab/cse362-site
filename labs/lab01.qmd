@@ -1,0 +1,309 @@
+---
+title: "Lab 1: Git Basics"
+subtitle: "Week 1 · Thursday"
+---
+
+## Overview
+
+In this lab, each student records, inspects and restores changes in a small program with Git.
+All work happens on the student's own computer.
+GitHub is not used until week 2.
+
+| Part | Content | Time |
+|---|---|---|
+| A | Setup, done together during the demonstration | During the slides |
+| B | Recording changes | 20 min |
+| C | One change per commit | 20 min |
+| D | Returning to earlier versions | 25 min |
+| E | Files that Git ignores | 5 min |
+| Check-off | History, answers and two questions at the computer | 15 min |
+
+### Questions
+
+Ten questions appear in the parts below.
+Each answer goes in a file named `answers.md` in the `kitbook-practice` folder, and is a sentence or two long.
+Some questions ask for a prediction: the prediction is written down before the command is run, then checked.
+The file is committed at the end of the lab (see "Recording the Answers").
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Repository | A project folder together with the full record of its changes |
+| Commit | A recorded snapshot of the project at one moment |
+| Working directory | The files as they are on disk now |
+| Staging area | The set of changes selected for the next commit |
+| Diff | A listing of the lines that differ between two versions of a file |
+| `HEAD` | Git's name for the latest commit |
+
+### The practice program
+
+`kitbook-practice` is a small program based on Kitbook.
+It lists a unit's resources and records bookings in a file named `bookings.csv`.
+
+| File | Content |
+|---|---|
+| `resources.csv` | One line per resource: code, name and type |
+| `kitbook.py` | The program |
+| `README.md` | How to run the program |
+| `.gitignore` | Files that Git does not record |
+
+## Part A: Setup
+
+This part is done together during the demonstration.
+A student who missed it runs these commands before Part B.
+
+1. Download [kitbook-practice.zip](kitbook-practice.zip) and unzip it.
+2. Open a terminal in the `kitbook-practice` folder.
+3. Run:
+
+```
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.org"
+git init -b main
+git add .
+git commit -m "Add starting files"
+git log --oneline
+```
+
+The last command shows one commit, "Add starting files".
+
+On macOS, the commands in this lab use `python`. If the terminal reports that `python` is not found, use `python3` instead.
+
+## Part B: Recording Changes
+
+### B1. Add a resource
+
+1. Open `resources.csv` in VS Code and add this line at the end, then save the file:
+
+    ```
+    GPS-01,GPS receiver 1,equipment
+    ```
+
+2. Run `git status`. The file `resources.csv` is listed under *Changes not staged for commit*.
+3. Run `git diff`. The new line starts with `+`.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 1.** Before running the next step, predict whether `git diff` (without `--staged`) will show anything after `git add resources.csv`, and explain why. Then run `git diff` after step 4 to check.
+:::
+
+4. Run `git add resources.csv`, then `git status` again. The file is now under *Changes to be committed*.
+5. Run `git diff --staged`. It shows the same line, now in the staging area.
+6. Commit the change:
+
+    ```
+    git commit -m "Add GPS receiver 1"
+    ```
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 2.** `git status` now reports nothing to commit. Where is the GPS line now: in the working directory, the staging area, the repository, or more than one of these?
+:::
+
+### B2. Reject bookings that end before they start
+
+The program currently accepts a booking whose end date is before its start date.
+
+1. Try it:
+
+    ```
+    python kitbook.py book RAD-01 2027-01-22 2027-01-20 "Wrong dates"
+    ```
+
+    The program prints "Booked RAD-01 ...", which is wrong.
+
+2. In `kitbook.py`, in the function `book`, add a check after the line `end = date.fromisoformat(end_text)`.
+   When `end` is before `start`, the function prints "The end date cannot be before the start date." and returns `1` without recording the booking.
+3. Run the same command again. The program now prints the error message.
+4. Check that a correct booking still works:
+
+    ```
+    python kitbook.py book RAD-01 2027-01-20 2027-01-21 "Navigation exercise"
+    ```
+
+5. Run `git diff` and read the added lines.
+6. Stage and commit the change with a message that says what changed, for example "Reject bookings that end before they start".
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 3.** A teammate reads only the output of `git log --oneline`. What does your B2 commit message tell them about the change?
+:::
+
+## Part C: One Change per Commit
+
+The `list` command shows every resource.
+The unit wants to list only one type, for example only equipment.
+
+### C1. Add a type filter
+
+1. Change `kitbook.py` so that `python kitbook.py list equipment` shows only resources of type `equipment`.
+   `python kitbook.py list` without a type still shows every resource.
+2. Test both commands.
+
+### C2. Document the type filter
+
+1. In `README.md`, under "Run", add an example of the new command:
+
+    ```
+    python kitbook.py list equipment
+    ```
+
+2. Run `git status`. Two files are changed: `kitbook.py` and `README.md`.
+
+### C3. Record the two changes as two commits
+
+The code and the documentation are recorded separately, so that each commit contains one complete change.
+
+1. Stage both files by mistake:
+
+    ```
+    git add .
+    git status
+    ```
+
+2. Remove `README.md` from the staging area. The change itself is kept.
+
+    ```
+    git restore --staged README.md
+    git status
+    ```
+
+    Only `kitbook.py` is now under *Changes to be committed*.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 4.** Where is the change to `README.md` now: lost, in the staging area, or in the working directory? Which output shows it?
+:::
+
+3. Commit the code: `git commit -m "Add an optional type filter to the list command"`
+4. Stage and commit the documentation in a second commit, with its own message.
+5. Run `git log --oneline`. The two changes appear as two separate commits.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 5.** Give one situation in which having the code and the documentation in separate commits is useful.
+:::
+
+## Part D: Returning to Earlier Versions
+
+The commands in this part need commit identifiers.
+`git log --oneline` lists them: the identifier is the first word of each line, for example `2e35885`.
+Each student's identifiers are different.
+
+### D1. View an earlier version of a file
+
+1. Find the identifier of the commit "Add starting files".
+2. Show `resources.csv` as it was in that commit, replacing `<commit>` with the identifier:
+
+    ```
+    git show <commit>:resources.csv
+    ```
+
+    The GPS receiver is not in the list.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 6.** Did `git show <commit>:resources.csv` change the file on disk? Which command confirms the answer?
+:::
+
+### D2. Compare two commits
+
+1. Show every change made since the first commit:
+
+    ```
+    git diff <commit> HEAD
+    ```
+
+2. Run `git show` with the identifier of the commit that added the date check.
+   It shows only the lines that this commit changed.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 7.** Which of the two commands in D2 shows more lines, and why?
+:::
+
+### D3. Restore an earlier version of a file
+
+GPS receiver 1 was returned to the main depot, so it must be removed from `resources.csv`.
+The version of `resources.csv` in the first commit has the right content.
+
+1. Restore that version:
+
+    ```
+    git restore --source=<commit> resources.csv
+    ```
+
+2. Run `git diff`. The GPS line appears with a `-`, meaning it is removed.
+3. Stage and commit the change, with a message that says what changed and why.
+4. Run `git log --oneline`.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 8.** The GPS line is no longer in `resources.csv`. Is the commit that added it gone from the history? Which command would show the GPS line again?
+:::
+
+### D4. Undo an uncommitted change
+
+1. Open `kitbook.py`, delete any line, and save the file.
+2. Run `git status` and `git diff` to see the change.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 9.** Before running the next step, predict what `kitbook.py` will contain after `git restore kitbook.py`. Why can this step not be undone?
+:::
+
+3. Discard it:
+
+    ```
+    git restore kitbook.py
+    git status
+    ```
+
+    `git status` reports "nothing to commit, working tree clean".
+4. Run `python kitbook.py list` to check that the program works again.
+
+
+## Part E: Files That Git Ignores
+
+1. Run `ls` (macOS) or `dir` (Windows). The folder contains `bookings.csv`, created by the bookings made in Part B.
+2. Run `git status`. It does not list `bookings.csv`.
+3. Open `.gitignore` and read its content.
+
+::: {.callout-note appearance="simple" icon=false}
+**Question 10.** Why does `git status` not list `bookings.csv`? What would `git status` show if `.gitignore` were deleted?
+:::
+
+## Recording the Answers
+
+1. Check that `answers.md` contains an answer to each of the ten questions, numbered 1 to 10.
+2. Commit it:
+
+    ```
+    git add answers.md
+    git commit -m "Add answers to the lab questions"
+    ```
+
+## Check-off
+
+Before leaving, each student shows the output of `git log --oneline` to the instructor.
+The history contains these commits, in this order, with each student's own messages:
+
+1. Add starting files
+2. Add GPS receiver 1
+3. The date check
+4. The type filter (code)
+5. The type filter (documentation)
+6. The removal of GPS receiver 1
+7. The answers to the lab questions
+
+The instructor reads `answers.md` and then asks two short questions at the computer, such as:
+
+- Which commit added the date check, and how did you find it?
+- What is in the staging area right now, and how can you tell?
+- What is the difference between `git diff` and `git diff --staged`?
+- How would you see `resources.csv` as it was after the GPS receiver was added?
+
+## Extension (optional)
+
+Rewrite each poor commit message below as a useful one.
+Each useful message says what changed and, when it is not obvious, why.
+
+| Poor message | Change it describes |
+|---|---|
+| update | A new room, Briefing room B, added to `resources.csv` |
+| fix | The `book` command now accepts resource codes typed in lower case |
+| stuff | The README now explains the date format |
+| asdf | Two bookings in the past removed from the test data |

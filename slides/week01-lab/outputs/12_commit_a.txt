@@ -1,0 +1,4 @@
+$ git add resources.csv
+$ git commit -m "Add portable projector 2"
+[main d1f2e79] Add portable projector 2
+ 1 file changed, 1 insertion(+)

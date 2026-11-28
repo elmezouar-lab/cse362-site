@@ -1,0 +1,4 @@
+$ git add README.md
+$ git commit -m "Document the resource code format"
+[main 0b0e357] Document the resource code format
+ 1 file changed, 2 insertions(+)

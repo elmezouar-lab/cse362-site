@@ -1,0 +1,8 @@
+$ git add .
+$ git commit -m "Add starting files"
+[main (root-commit) 2e35885] Add starting files
+ 4 files changed, 81 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 kitbook.py
+ create mode 100644 resources.csv

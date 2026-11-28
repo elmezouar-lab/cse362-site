@@ -1,0 +1,9 @@
+$ git show 2e35885:resources.csv
+code,name,type
+VEH-01,Light utility vehicle 1,vehicle
+VEH-02,Light utility vehicle 2,vehicle
+RM-101,Briefing room A,room
+RAD-01,Handheld radio set 1,equipment
+RAD-02,Handheld radio set 2,equipment
+RAD-03,Handheld radio set 3,equipment
+PRJ-01,Portable projector 1,equipment

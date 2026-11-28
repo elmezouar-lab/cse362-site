@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - labs/kitbook-practice.zip
 
 website:
   title: "CSE362 Winter 2027"

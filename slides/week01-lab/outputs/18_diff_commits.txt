@@ -1,0 +1,11 @@
+$ git diff 2e35885 HEAD -- resources.csv
+diff --git a/resources.csv b/resources.csv
+index d7cdf1b..b0f965f 100644
+--- a/resources.csv
++++ b/resources.csv
+@@ -6,3 +6,5 @@ RAD-01,Handheld radio set 1,equipment
+ RAD-02,Handheld radio set 2,equipment
+ RAD-03,Handheld radio set 3,equipment
+ PRJ-01,Portable projector 1,equipment
++RAD-04,Handheld radio set 4,equipment
++PRJ-02,Portable projector 2,equipment

@@ -1,0 +1,6 @@
+$ git log -n 1
+commit 0b0e357f752f5467f3c682e70494d9e8674bb221
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Thu Jan 14 13:28:00 2027 -0500
+
+    Document the resource code format

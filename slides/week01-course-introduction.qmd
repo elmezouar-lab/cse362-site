@@ -1,0 +1,261 @@
+---
+title: "CSE362 Software Engineering and Professional Practice"
+subtitle: "Winter 2027 · Course and Company Introduction"
+author: "Dr. Mariam El Mezouar"
+---
+
+## Scope of the Course
+
+- The course covers the design, implementation, testing and maintenance of a medium-scale software system, built by a team.
+- It also covers the professional and ethical responsibilities of software developers.
+
+## Changes in Development Practice
+
+- Software development now commonly uses AI tools that write and change code on request.
+- As a result, more of a developer's work consists of specifying changes, reviewing code and checking that it is correct.
+- The course therefore teaches established practices, such as version control, requirements, design and testing, together with their use alongside these AI tools.
+
+## Course Meetings
+
+| Meeting | Time | Room | Purpose |
+|---|---|---|---|
+| Lecture | Tuesday 12:00–12:50 | Girouard 149 | Concepts |
+| Lab | Thursday 13:00–14:50 | Sawyer 5206 | Hands-on work |
+| Company session | Friday 10:00–11:50 | Girouard 425 | Planning, reviews, presentations, midterm |
+
+: {tbl-colwidths="[20,32,18,30]"}
+
+- The *company session* is the Friday meeting in which the class works as a company.
+
+## Prerequisites
+
+- CSE250 or an equivalent course.
+- Basic programming in Python.
+- No prior experience with Git or GitHub is required.
+
+## Limestone Software and Kitbook
+
+- The class works as one software team at a company, Limestone Software.
+- The team maintains and extends Kitbook, a system for booking shared resources in a unit.
+- The current version of Kitbook works, but it has known defects and missing features.
+
+## Activities Supported by Kitbook
+
+- Booking vehicles, rooms and equipment.
+- Approving or refusing booking requests.
+- Recording when an item is issued and when it is returned.
+- Taking an item out of service for maintenance.
+
+## Roles in the Company
+
+- *Client*: the person who requests features and accepts or rejects the result.
+- *Developer*: a team member who designs, writes and tests changes.
+- *Tech lead*: the developer who coordinates the team's work for one sprint.
+
+## Role Assignments
+
+| Role | Held by |
+|---|---|
+| Client and manager | Instructor |
+| Developer: bookings and availability | One student |
+| Developer: approvals and access control | One student |
+| Developer: inventory, maintenance and audit | One student |
+| Tech lead | One developer per sprint, in rotation |
+
+- Developer areas are assigned in week 3.
+
+## Structure of the Term
+
+- A *sprint* is a fixed period, usually two weeks, in which the team delivers an agreed set of changes.
+
+| Weeks | Activity |
+|---|---|
+| 1–2 | Version control with Git and GitHub |
+| 3 | Joining the Kitbook project and setting up development tools |
+| 4–13 | Four sprints on Kitbook |
+| February 15–19 | Reading week |
+| Friday, March 5 | Midterm exam |
+
+: {tbl-colwidths="[30,70]"}
+
+## The Sprint Cycle
+
+- *Sprint planning*: the team chooses the changes for the sprint.
+- *Sprint review*: the team shows the finished changes to the client.
+- *Retrospective*: the team decides what to change in how it works.
+
+::: {.steps}
+[Sprint planning (Friday)]{.step} [→]{.arrow} [Work (labs and between sessions)]{.step} [→]{.arrow} [Sprint review (Friday)]{.step} [→]{.arrow} [Retrospective (Friday)]{.step} [→ next sprint]{.arrow}
+:::
+
+## Terms for AI-Assisted Development
+
+- *Coding agent*: an AI tool that reads and edits code and runs commands on request.
+- *Specification*: a written description of what a change must do, prepared before the change is made.
+- *Pull request*: a request to add a set of changes to the shared code, reviewed by a teammate first.
+
+## Path of One Change
+
+::: {.steps}
+[Task]{.step} [→]{.arrow} [Specification]{.step} [→]{.arrow} [Agent implements]{.step} [→]{.arrow} [Tests run]{.step} [→]{.arrow} [Pull request]{.step} [→]{.arrow} [Teammate review]{.step} [→]{.arrow} [Change accepted]{.step}
+:::
+
+- The developer writes the specification and checks the agent's work at every step.
+- Each developer is responsible for every change they submit, including code written by the coding agent.
+
+## Assessment
+
+| Component | Weight |
+|---|---|
+| Project (team work and individual contribution) | 60% |
+| Midterm exam, Friday, March 5 | 25% |
+| Ethics presentation | 10% |
+| Engagement in ethics discussions | 5% |
+
+- Ethics presentations take place on March 19, April 2 and April 9.
+- Presentation topics are published later in the term.
+
+## Assessment of Individual Contribution
+
+- *Code review*: a teammate's check of a change before it is accepted.
+- *Walkthrough*: a developer's explanation of their own accepted code.
+- The individual part of each project mark is based on:
+  - the quality of the student's pull requests and code reviews,
+  - the student's walkthroughs at sprint reviews.
+
+## Course Policies
+
+- *AI use*: coding agents and other AI tools are expected in project work. They are not permitted in the midterm exam.
+- *Responsibility*: each student must be able to explain any code they submit.
+- *Academic integrity*: RMC's academic regulations apply to all work.
+- *Accommodations*: requests go to the RMC Accommodations Office (accommodation@rmc-cmr.ca).
+
+## Tools and Accounts
+
+| Tool | Use | First used |
+|---|---|---|
+| Git | Records the history of changes to code | Week 1 |
+| GitHub | Hosts the shared code; supports pull requests and reviews | Week 2 |
+| Claude Code | Coding agent | Week 3 |
+| Slack | Team communication | Week 1 |
+
+## Problems Addressed by Version Control
+
+- A software project changes many times during its life.
+- Developers need to return to an earlier version when a change introduces an error.
+- Developers need to know who changed what, when and why.
+- Several developers change the same files at the same time, and their changes must be combined.
+
+## Version Control, Git and GitHub
+
+- *Version control*: the practice of recording every change to a project, so that earlier versions can be recovered and changes can be combined.
+- *Git*: the version control system used in this course. Git runs on each developer's computer.
+- *GitHub*: a website that stores copies of Git repositories and supports collaboration. GitHub is introduced in week 2.
+
+```{=html}
+<div class="flow">
+  <div class="box"><strong>Developer A's computer</strong><span>Git repository</span></div>
+  <div class="arrow">⇄</div>
+  <div class="box accent"><strong>GitHub</strong><span>Shared copy of the repository</span></div>
+  <div class="arrow">⇄</div>
+  <div class="box"><strong>Developer B's computer</strong><span>Git repository</span></div>
+</div>
+```
+
+## Repository
+
+- *Repository*: a project folder together with the full record of its changes.
+- `kitbook-practice` is a small program, based on Kitbook, used in this week's lab.
+
+```{.text}
+kitbook-practice/
+  .git    ← record of all changes, kept by Git
+  .gitignore
+  README.md
+  kitbook.py
+  resources.csv
+```
+
+## Commit
+
+- *Commit*: a recorded snapshot of the project at one moment.
+
+```{=html}
+<div class="commit-card">
+  <div><span class="label">Identifier</span><code>0b9ec9c55fe879e5ea323a338c5be50474ee41df</code></div>
+  <div><span class="label">Author</span>Mariam El Mezouar &lt;mariam.el-mezouar@rmc.ca&gt;</div>
+  <div><span class="label">Date</span>Fri Jan 08 09:20:00 2027</div>
+  <div><span class="label">Message</span>Add handheld radio set 4</div>
+</div>
+```
+
+- Git usually shows only the first seven characters of the identifier, for example `0b9ec9c`.
+
+## History
+
+- *History*: the sequence of commits in a repository, from the first commit to the latest.
+
+```{=html}
+<div class="flow"><div class="box"><code>19428b9</code><span>Add starting files</span></div><div class="arrow">→</div><div class="box"><code>0b9ec9c</code><span>Add handheld radio set 4</span></div><div class="arrow">→</div><div class="box"><code>1d71669</code><span>Reject bookings that end before they start</span></div></div>
+```
+
+- Git lists the same history newest first:
+
+```{.text}
+1d71669 Reject bookings that end before they start
+0b9ec9c Add handheld radio set 4
+19428b9 Add starting files
+```
+
+## Working Directory and Staging Area
+
+- *Working directory*: the files as they are on disk now, including changes that are not yet recorded.
+- *Staging area*: the set of changes selected for the next commit.
+
+```{=html}
+<div class="flow">
+  <div class="box"><strong>Working directory</strong><span>Files as they are now</span></div>
+  <div class="box"><strong>Staging area</strong><span>Changes selected for the next commit</span></div>
+  <div class="box accent"><strong>Repository</strong><span>Recorded commits</span></div>
+</div>
+```
+
+- The staging area lets a developer record only some of the changed files in a commit, so that each commit contains one complete change.
+
+## Path of a Change Through Git
+
+```{=html}
+<div class="flow">
+  <div class="box"><strong>Working directory</strong></div>
+  <div class="arrow labelled"><code>git add</code><span>→</span></div>
+  <div class="box"><strong>Staging area</strong></div>
+  <div class="arrow labelled"><code>git commit</code><span>→</span></div>
+  <div class="box accent"><strong>Repository</strong></div>
+</div>
+```
+
+- Editing a file changes only the working directory.
+- `git add` selects a change for the next commit.
+- `git commit` records the selected changes as a new commit.
+
+## Example: Recording One Change
+
+- The change: a line for handheld radio set 4 is added to `resources.csv`.
+
+| Step | Working directory | Staging area | Repository |
+|---|---|---|---|
+| Edit the file | Changed | Empty | Unchanged |
+| `git add` | Changed | Contains the change | Unchanged |
+| `git commit` | Matches the last commit | Empty | New commit `0b9ec9c` |
+
+: {tbl-colwidths="[22,28,26,24]"}
+
+- Thursday's lab applies these steps with the actual commands.
+
+## Before Thursday's Lab
+
+- Required before the lab:
+  - a GitHub account, with the username sent to the instructor,
+  - Git, Python 3 and VS Code installed on a laptop,
+  - the Slack invitation accepted.
+- Course site: <https://elmezouar-lab.github.io/cse362-site/>

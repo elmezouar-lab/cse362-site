@@ -1,0 +1,2 @@
+$ git init -b main
+Initialized empty Git repository in ~/kitbook-practice/.git/

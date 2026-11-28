@@ -1,0 +1,5 @@
+commit 0b9ec9c55fe879e5ea323a338c5be50474ee41df
+Author: Mariam El Mezouar <mariam.el-mezouar@rmc.ca>
+Date:   Fri Jan 08 09:20:00 2027
+
+    Add handheld radio set 4

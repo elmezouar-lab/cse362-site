@@ -8,4 +8,5 @@ The arrow keys move between slides, and the slide number appears at the bottom r
 
 | Week | Session | Slides |
 |---|---|---|
+| 1 | Course and company introduction | [Open](week01-course-introduction.qmd) |
 | 1 | Version control with Git | [Open](week01-git-basics.qmd) |

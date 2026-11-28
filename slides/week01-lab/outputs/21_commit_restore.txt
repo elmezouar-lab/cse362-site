@@ -1,0 +1,4 @@
+$ git add resources.csv
+$ git commit -m "Remove portable projector 2, which the unit no longer has"
+[main f49635c] Remove portable projector 2, which the unit no longer has
+ 1 file changed, 1 deletion(-)

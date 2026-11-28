@@ -1,0 +1,5 @@
+$ git log --oneline
+0b0e357 Document the resource code format
+d1f2e79 Add portable projector 2
+4596de3 Add handheld radio set 4
+2e35885 Add starting files

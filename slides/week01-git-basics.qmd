@@ -1,8 +1,376 @@
 ---
-title: "Version Control with Git"
-subtitle: "CSE362 Software Engineering and Professional Practice — Week 1"
+title: "Git Basics"
+subtitle: "CSE362 Software Engineering and Professional Practice — Week 1 Lab"
 ---
 
-## Slides in preparation
+## Configuring Git
 
-The content of this session is being written.
+```{.text}
+$ git --version
+$ git config --global user.name "Jordan Lee"
+$ git config --global user.email "jordan.lee@example.org"
+```
+
+- `git --version` checks that Git is installed.
+- The two `git config` commands set the author's name and email.
+- Git records this name and email in every commit.
+- `--global` applies the setting to every repository on the computer, so these commands are run once.
+
+## Creating a Repository
+
+```{.text}
+$ git init -b main
+Initialized empty Git repository in ~/kitbook-practice/.git/
+```
+
+- `git init` turns the current folder into a repository by creating the hidden `.git` folder.
+- `-b main` names the first branch `main`. Branches are introduced on Friday.
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li><code>.gitignore</code> <span class='tag'>untracked</span></li><li><code>README.md</code> <span class='tag'>untracked</span></li><li><code>kitbook.py</code> <span class='tag'>untracked</span></li><li><code>resources.csv</code> <span class='tag'>untracked</span></li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><span class="empty">No commits yet</span></li></ul></div></div>
+```
+
+## Reading the Output of git status
+
+```{.text}
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.gitignore
+	README.md
+	kitbook.py
+	resources.csv
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+
+- *Untracked file*: a file in the working directory that Git does not record yet.
+- `git status` also suggests the next command, here `git add`.
+
+## Recording the First Commit
+
+```{.text}
+$ git add .
+$ git commit -m "Add starting files"
+[main (root-commit) 2e35885] Add starting files
+ 4 files changed, 81 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 kitbook.py
+ create mode 100644 resources.csv
+```
+
+- `git add .` stages every change in the current folder. The dot means "this folder".
+- `git commit -m` records the staged changes. The text after `-m` is the commit message.
+
+## State After the First Commit
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li><code>.gitignore</code></li><li><code>README.md</code></li><li><code>kitbook.py</code></li><li><code>resources.csv</code></li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+- The repository now holds one commit, `2e35885`, containing all four files.
+- The working directory matches that commit, and the staging area is empty.
+
+## Changing a File
+
+- A line for handheld radio set 4 is added to `resources.csv` in an editor.
+
+```{.text}
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   resources.csv
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+- *Changes not staged for commit* lists changes that exist only in the working directory.
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li><code>resources.csv</code> <span class='tag changed'>changed</span></li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+## Viewing Uncommitted Changes
+
+- *Diff*: a listing of the lines that differ between two versions of a file.
+
+```{.text}
+$ git diff
+diff --git a/resources.csv b/resources.csv
+index d7cdf1b..e0f0462 100644
+--- a/resources.csv
++++ b/resources.csv
+@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment
+ RAD-02,Handheld radio set 2,equipment
+ RAD-03,Handheld radio set 3,equipment
+ PRJ-01,Portable projector 1,equipment
++RAD-04,Handheld radio set 4,equipment
+```
+
+- A line starting with `+` was added. A line starting with `-` was removed.
+- Lines without a sign are unchanged and are shown for context.
+
+## Staging a Change
+
+```{.text}
+$ git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   resources.csv
+```
+
+- `git add resources.csv` moved the change to the staging area.
+- *Changes to be committed* is how `git status` lists the staging area.
+- `git diff --staged` shows the staged lines, in the same format as `git diff`.
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li><code>resources.csv</code> <span class='tag staged'>staged</span></li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+## Committing the Staged Change
+
+```{.text}
+$ git commit -m "Add handheld radio set 4"
+[main 4596de3] Add handheld radio set 4
+ 1 file changed, 1 insertion(+)
+```
+
+- The commit received the identifier `4596de3`.
+- The working directory now matches the latest commit, and the staging area is empty again.
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>4596de3</code> Add handheld radio set 4</li><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+## Two Changes in the Working Directory
+
+- Two unrelated changes are waiting. Each should be recorded in its own commit, so that each commit contains one complete change.
+
+```{.text}
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.md
+	modified:   resources.csv
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li><code>README.md</code> <span class='tag changed'>changed</span></li><li><code>resources.csv</code> <span class='tag changed'>changed</span></li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>4596de3</code> Add handheld radio set 4</li><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+## Removing a Change from the Staging Area
+
+```{.text}
+$ git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   README.md
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   resources.csv
+```
+
+- Here `README.md` was staged first by mistake.
+
+```{.text}
+$ git restore --staged README.md
+```
+
+- `git restore --staged` moves the change back to the working directory. The change itself is kept.
+
+## Recording the Two Changes Separately
+
+```{.text}
+$ git add resources.csv
+$ git commit -m "Add portable projector 2"
+[main d1f2e79] Add portable projector 2
+ 1 file changed, 1 insertion(+)
+```
+
+```{.text}
+$ git add README.md
+$ git commit -m "Document the resource code format"
+[main 0b0e357] Document the resource code format
+ 1 file changed, 2 insertions(+)
+```
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>0b0e357</code> Document the resource code format</li><li><code>d1f2e79</code> Add portable projector 2</li><li><code>4596de3</code> Add handheld radio set 4</li><li><code>2e35885</code> Add starting files</li></ul></div></div>
+```
+
+## Viewing the History
+
+```{.text}
+$ git log --oneline
+0b0e357 Document the resource code format
+d1f2e79 Add portable projector 2
+4596de3 Add handheld radio set 4
+2e35885 Add starting files
+```
+
+- `git log --oneline` lists one commit per line, newest first.
+- `git log` without `--oneline` also shows the author and date of each commit:
+
+```{.text}
+$ git log -n 1
+commit 0b0e357f752f5467f3c682e70494d9e8674bb221
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Thu Jan 14 13:28:00 2027 -0500
+
+    Document the resource code format
+```
+
+## Viewing One Commit
+
+```{.text}
+$ git show 4596de3
+commit 4596de3c1d41f0e429e05085e6c58d8f1a3f3ada
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Thu Jan 14 13:14:00 2027 -0500
+
+    Add handheld radio set 4
+
+diff --git a/resources.csv b/resources.csv
+index d7cdf1b..e0f0462 100644
+--- a/resources.csv
++++ b/resources.csv
+@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment
+ RAD-02,Handheld radio set 2,equipment
+ RAD-03,Handheld radio set 3,equipment
+ PRJ-01,Portable projector 1,equipment
++RAD-04,Handheld radio set 4,equipment
+```
+
+- `git show` displays a commit's details followed by the diff it introduced.
+
+## Viewing an Earlier Version of a File
+
+```{.text}
+$ git show 2e35885:resources.csv
+code,name,type
+VEH-01,Light utility vehicle 1,vehicle
+VEH-02,Light utility vehicle 2,vehicle
+RM-101,Briefing room A,room
+RAD-01,Handheld radio set 1,equipment
+RAD-02,Handheld radio set 2,equipment
+RAD-03,Handheld radio set 3,equipment
+PRJ-01,Portable projector 1,equipment
+```
+
+- `git show 2e35885:resources.csv` prints the file as it was in commit `2e35885`.
+- The working directory does not change.
+
+## Comparing Two Commits
+
+```{.text}
+$ git diff 2e35885 HEAD -- resources.csv
+diff --git a/resources.csv b/resources.csv
+index d7cdf1b..b0f965f 100644
+--- a/resources.csv
++++ b/resources.csv
+@@ -6,3 +6,5 @@ RAD-01,Handheld radio set 1,equipment
+ RAD-02,Handheld radio set 2,equipment
+ RAD-03,Handheld radio set 3,equipment
+ PRJ-01,Portable projector 1,equipment
++RAD-04,Handheld radio set 4,equipment
++PRJ-02,Portable projector 2,equipment
+```
+
+- `git diff 2e35885 HEAD` compares the first commit with the latest one.
+- `HEAD` is Git's name for the latest commit.
+- `-- resources.csv` limits the comparison to one file.
+
+## Restoring an Earlier Version of a File
+
+- The unit no longer has portable projector 2, so `resources.csv` should return to its version in commit `4596de3`.
+
+```{.text}
+$ git restore --source=4596de3 resources.csv
+```
+
+```{.text}
+$ git add resources.csv
+$ git commit -m "Remove portable projector 2, which the unit no longer has"
+[main f49635c] Remove portable projector 2, which the unit no longer has
+ 1 file changed, 1 deletion(-)
+```
+
+- `git restore --source` copies the earlier version into the working directory. The change is then staged and committed as usual.
+- The history keeps every commit. Restoring adds a new commit and deletes nothing.
+
+## An Unwanted Change
+
+- A line in `kitbook.py` was deleted by mistake.
+
+```{.text}
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   kitbook.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+```{=html}
+<div class="state"><div class="area "><div class="area-title">Working directory</div><ul><li><code>kitbook.py</code> <span class='tag changed'>changed</span></li></ul></div><div class="arrow">→</div><div class="area "><div class="area-title">Staging area</div><ul><li class="empty">Empty</li></ul></div><div class="arrow">→</div><div class="area repo"><div class="area-title">Repository</div><ul><li><code>f49635c</code> Remove portable projector 2, ...</li><li>…</li></ul></div></div>
+```
+
+## Undoing an Uncommitted Change
+
+```{.text}
+$ git restore kitbook.py
+```
+
+```{.text}
+$ git status
+On branch main
+nothing to commit, working tree clean
+```
+
+- `git restore kitbook.py` returns the file to its version in the latest commit.
+- The discarded change cannot be recovered, because it was never committed.
+- *Working tree* is Git's name for the working directory.
+
+## Writing Commit Messages
+
+- One question separates a useful message from a poor one: does the message say what changed and why?
+
+| Poor message | Useful message |
+|---|---|
+| update | Add handheld radio set 4 |
+| fix stuff | Reject bookings that end before they start |
+| changes | Remove portable projector 2, which the unit no longer has |
+
+: {tbl-colwidths="[30,70]"}
+
+- The first line is a short summary, written as a command: "Add", not "Added".
+- The reason is added when it is not obvious from the change itself.
+
+## Lab Tasks
+
+| Part | Content |
+|---|---|
+| B | Recording changes |
+| C | One change per commit |
+| D | Returning to earlier versions |
+| E | Files that Git ignores |
+| Check-off | History and two questions at the computer |
+
+- Instructions: [Lab 1 on the course site](../labs/lab01.qmd)

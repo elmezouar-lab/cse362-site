@@ -1,0 +1,16 @@
+$ git show 4596de3
+commit 4596de3c1d41f0e429e05085e6c58d8f1a3f3ada
+Author: Jordan Lee <jordan.lee@example.org>
+Date:   Thu Jan 14 13:14:00 2027 -0500
+
+    Add handheld radio set 4
+
+diff --git a/resources.csv b/resources.csv
+index d7cdf1b..e0f0462 100644
+--- a/resources.csv
++++ b/resources.csv
+@@ -6,3 +6,4 @@ RAD-01,Handheld radio set 1,equipment
+ RAD-02,Handheld radio set 2,equipment
+ RAD-03,Handheld radio set 3,equipment
+ PRJ-01,Portable projector 1,equipment
++RAD-04,Handheld radio set 4,equipment

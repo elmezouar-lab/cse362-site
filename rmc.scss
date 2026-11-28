@@ -19,6 +19,35 @@ $presentation-h2-font-size: 1.5em;
 .reveal .footer { color: #555; font-size: 0.45em; }
 .reveal pre { font-size: 0.6em; line-height: 1.4; background: #f6f8fa; border: 1px solid #ddd; border-radius: 4px; padding: 0.4em 0.6em; }
 .reveal pre code { max-height: none; }
-.reveal .cell-output-display svg { width: 75% !important; max-width: 75% !important; height: auto; }
+.reveal .cell-output-display svg { width: 90% !important; max-width: 90% !important; height: auto; }
 .reveal .title-slide h1.title { color: $rmc-red; }
 .reveal .title-slide { border-left: 12px solid $rmc-red; padding-left: 0.6em; }
+
+.reveal .steps { font-size: 0.72em; margin: 0.8em 0; }
+.reveal .steps p { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6em 0.4em; margin: 0; }
+.reveal .steps .step { border: 2px solid $rmc-red; border-radius: 6px; padding: 0.25em 0.55em; background: #fbf3f4; white-space: nowrap; }
+.reveal .steps .arrow { color: #777; font-weight: bold; }
+
+.reveal .flow { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 0.5em; margin: 0.7em 0; font-size: 0.68em; }
+.reveal .flow .box { display: flex; flex-direction: column; justify-content: center; gap: 0.2em; border: 2px solid #555; border-radius: 8px; padding: 0.45em 0.8em; background: #f7f7f7; text-align: center; min-width: 7em; }
+.reveal .flow .box.accent { border-color: $rmc-red; background: #fbf3f4; }
+.reveal .flow .box span { font-size: 0.85em; color: #444; }
+.reveal .flow .arrow { align-self: center; font-size: 1.4em; color: #777; font-weight: bold; }
+.reveal .flow .arrow.labelled { display: flex; flex-direction: column; align-items: center; font-size: 1em; }
+.reveal .flow .arrow.labelled span { font-size: 1.6em; line-height: 1; }
+.reveal .commit-card { border: 2px solid $rmc-red; border-radius: 8px; background: #fbf3f4; padding: 0.5em 0.9em; font-size: 0.7em; margin: 0.7em 0; }
+.reveal .commit-card div { padding: 0.25em 0; border-bottom: 1px solid #e6c9cd; }
+.reveal .commit-card div:last-child { border-bottom: none; }
+.reveal .commit-card .label { display: inline-block; width: 7em; font-weight: 600; color: $rmc-red; }
+
+.reveal .state { display: flex; align-items: stretch; justify-content: center; gap: 0.4em; margin: 0.5em 0; font-size: 0.55em; }
+.reveal .state .area { flex: 1; border: 2px solid #555; border-radius: 8px; background: #f7f7f7; padding: 0.3em 0.6em; max-width: 14em; }
+.reveal .state .area.repo { border-color: $rmc-red; background: #fbf3f4; }
+.reveal .state .area-title { font-weight: 700; border-bottom: 1px solid #ccc; margin-bottom: 0.2em; text-align: center; }
+.reveal .state ul { list-style: none; margin: 0; padding: 0; }
+.reveal .state li { margin: 0.15em 0; }
+.reveal .state li.empty, .reveal .state .empty { color: #888; font-style: italic; }
+.reveal .state .arrow { align-self: center; font-size: 1.6em; color: #777; }
+.reveal .state .tag { font-size: 0.8em; padding: 0 0.3em; border-radius: 4px; background: #e2e4e8; margin-left: 0.2em; }
+.reveal .state .tag.changed { background: #fff3c4; }
+.reveal .state .tag.staged { background: #d8f3dc; }
