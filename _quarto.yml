@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - labs/kitbook-practice.zip
+    - slides/pdf/*.pdf
 
 website:
   title: "CSE362 Winter 2027"

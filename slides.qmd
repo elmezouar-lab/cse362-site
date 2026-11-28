@@ -4,9 +4,10 @@ title: "Slides"
 
 Slides are added here before each session.
 Each deck opens in the browser.
+The HTML download works offline exactly as in class. The PDF has one page per slide, for printing or notes.
 In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.
 
-| Week | Session | Slides |
-|---|---|---|
-| 1 | Course and company introduction | [Open](slides/week01-course-introduction.qmd) |
-| 1 | Git basics (Thursday lab) | [Open](slides/week01-git-basics.qmd) |
+| Week | Session | Slides | Offline |
+|---|---|---|---|
+| 1 | Course and company introduction | [Open](slides/week01-course-introduction.qmd) | [HTML](slides/week01-course-introduction.html){download="week01-course-introduction.html"} · [PDF](slides/pdf/week01-course-introduction.pdf) |
+| 1 | Git basics (Thursday lab) | [Open](slides/week01-git-basics.qmd) | [HTML](slides/week01-git-basics.html){download="week01-git-basics.html"} · [PDF](slides/pdf/week01-git-basics.pdf) |

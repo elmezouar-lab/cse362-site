@@ -9,6 +9,8 @@ In this lab, each student records, inspects and restores changes in a small prog
 All work happens on the student's own computer.
 GitHub is not used until week 2.
 
+Slides for this lab: [Git Basics](../slides/week01-git-basics.qmd).
+
 | Part | Content | Time |
 |---|---|---|
 | A | Setup, done together during the demonstration | During the slides |
