@@ -7,18 +7,144 @@
     "text": "Classes start on Monday, January 11 and end on Friday, April 16. Reading week is February 15–19. There is no class on Friday, March 26 (Good Friday). Topics with a link open their slides or lab instructions. All published materials are also listed on the Slides and Labs pages.\n\n\n\nWeek\nTuesday lecture\nThursday lab\nFriday session\n\n\n\n\n1 (Jan 12–15)\nCourse and company introduction\nGit basics: commits, history, diffs\nBranches and merges\n\n\n2 (Jan 19–22)\nRemote repositories and GitHub\nPull requests and code review in the practice repository\nMerge conflicts; fixing a pull request that fails CI\n\n\n3 (Jan 26–29)\nProfessional workflow: issues, branch protection, CI; agent context\nOnboarding to Kitbook\nAI-assisted development: coding agents, specifications\n\n\n4 (Feb 2–5)\nRequirements: user stories, acceptance criteria; knowledge persistence\nCoding agent setup; first agent-assisted bug fix\nSprint 1 planning\n\n\n5 (Feb 9–12)\nTesting and continuous integration; quality checks and hooks\nSprint 1 work\nSprint 1 review; Sprint 2 planning\n\n\nReading week\n\n\n\n\n\n6 (Feb 23–26)\nConcurrency and data integrity\nSprint 2 work\nSprint 2 work\n\n\n7 (Mar 2–5)\nArchitecture and design decisions; agent orchestration\nSprint 2 work\nMidterm exam\n\n\n8 (Mar 9–12)\nSecurity and access control; agent guardrails\nSprint 2 work\nSprint 2 review; Sprint 3 planning\n\n\n9 (Mar 16–19)\nExternal integrations and idempotency; Model Context Protocol\nSprint 3 work\nEthics presentation 1\n\n\n10 (Mar 23–26)\nPerformance and load testing; cost of agent use\nSprint 3 work\nNo class (Good Friday)\n\n\n11 (Mar 30–Apr 2)\nMonitoring and release management\nSprint 3 review; Sprint 4 planning\nEthics presentation 2\n\n\n12 (Apr 6–9)\nMaintenance and refactoring\nSprint 4 work\nEthics presentation 3\n\n\n13 (Apr 13–16)\nCourse wrap-up\nFinal release\nFinal presentation"
   },
   {
-    "objectID": "slides.html",
-    "href": "slides.html",
-    "title": "Slides",
+    "objectID": "labs/week01-friday.html",
+    "href": "labs/week01-friday.html",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
     "section": "",
-    "text": "Slides are added here before each session. Each deck opens in the browser. The HTML download works offline exactly as in class. The PDF has one page per slide, for printing or notes. In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.\n\n\n\nWeek\nSession\nSlides\nOffline\n\n\n\n\n1\nCourse and company introduction\nOpen\nHTML · PDF\n\n\n1\nGit basics (Thursday lab)\nOpen\nHTML · PDF"
+    "text": "In this exercise, each student develops two features and one fix on separate branches, then merges them into main. The work continues in the kitbook-practice repository from Thursday’s lab. All work happens on the student’s own computer.\nSlides for this session: Branches and Merges.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nA feature on a branch\n20 min\n\n\nB\nA fast-forward merge\n10 min\n\n\nC\nTwo branches and a merge commit\n25 min\n\n\nD\nReading the history and deleting branches\n10 min\n\n\nCheck-off\nHistory graph, answers and two questions at the computer\n15 min\n\n\n\n\n\nEight questions appear in the parts below. Each answer goes in a new file named answers-friday.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the exercise (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nBranch\nA named line of development; technically, a label that points to one commit\n\n\nmain\nThe branch created by git init, which holds the shared, working version\n\n\nHEAD\nGit’s marker for the branch currently in use; a new commit is added to that branch\n\n\nMerge\nCombining the commits of another branch into the branch in use\n\n\nFast-forward\nA merge that only moves the branch label forward and creates no new commit\n\n\nMerge commit\nA commit with two parents, created when both branches have new commits\n\n\n\n\n\n\n\n\n\n\n\n\n\nCommand\nEffect\n\n\n\n\ngit switch -c NAME\nCreates the branch NAME at the current commit and switches to it\n\n\ngit switch NAME\nSwitches to an existing branch and updates the files on disk to match it\n\n\ngit branch\nLists the branches; * marks the branch in use\n\n\ngit merge NAME\nMerges the branch NAME into the branch in use\n\n\ngit log --oneline --graph --all\nShows the commits of every branch, with the lines between them\n\n\ngit branch -d NAME\nDeletes the label NAME if its commits are already merged"
   },
   {
-    "objectID": "labs/index.html",
-    "href": "labs/index.html",
-    "title": "Labs",
+    "objectID": "labs/week01-friday.html#overview",
+    "href": "labs/week01-friday.html#overview",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
     "section": "",
-    "text": "Lab instructions are added here before each Thursday lab.\n\n\n\nWeek\nLab\nInstructions\n\n\n\n\n1\nGit basics\nLab 1\n\n\n2\nPull requests and code review\nIn preparation\n\n\n3\nOnboarding to Kitbook\nIn preparation"
+    "text": "In this exercise, each student develops two features and one fix on separate branches, then merges them into main. The work continues in the kitbook-practice repository from Thursday’s lab. All work happens on the student’s own computer.\nSlides for this session: Branches and Merges.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nA feature on a branch\n20 min\n\n\nB\nA fast-forward merge\n10 min\n\n\nC\nTwo branches and a merge commit\n25 min\n\n\nD\nReading the history and deleting branches\n10 min\n\n\nCheck-off\nHistory graph, answers and two questions at the computer\n15 min\n\n\n\n\n\nEight questions appear in the parts below. Each answer goes in a new file named answers-friday.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the exercise (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nBranch\nA named line of development; technically, a label that points to one commit\n\n\nmain\nThe branch created by git init, which holds the shared, working version\n\n\nHEAD\nGit’s marker for the branch currently in use; a new commit is added to that branch\n\n\nMerge\nCombining the commits of another branch into the branch in use\n\n\nFast-forward\nA merge that only moves the branch label forward and creates no new commit\n\n\nMerge commit\nA commit with two parents, created when both branches have new commits\n\n\n\n\n\n\n\n\n\n\n\n\n\nCommand\nEffect\n\n\n\n\ngit switch -c NAME\nCreates the branch NAME at the current commit and switches to it\n\n\ngit switch NAME\nSwitches to an existing branch and updates the files on disk to match it\n\n\ngit branch\nLists the branches; * marks the branch in use\n\n\ngit merge NAME\nMerges the branch NAME into the branch in use\n\n\ngit log --oneline --graph --all\nShows the commits of every branch, with the lines between them\n\n\ngit branch -d NAME\nDeletes the label NAME if its commits are already merged"
+  },
+  {
+    "objectID": "labs/week01-friday.html#before-starting",
+    "href": "labs/week01-friday.html#before-starting",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Before Starting",
+    "text": "Before Starting\n\nOpen a terminal in the kitbook-practice folder from Thursday’s lab.\nCheck that the repository is in a clean state:\ngit status\ngit log --oneline\ngit status reports “nothing to commit, working tree clean”, and the history ends with the commit of Thursday’s answers. If git status lists changed files, commit them or ask the instructor before continuing.\n\nOn macOS, the commands in this exercise use python. If the terminal reports that python is not found, use python3 instead."
+  },
+  {
+    "objectID": "labs/week01-friday.html#part-a-a-feature-on-a-branch",
+    "href": "labs/week01-friday.html#part-a-a-feature-on-a-branch",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Part A: A Feature on a Branch",
+    "text": "Part A: A Feature on a Branch\nThe unit wants to find resources by name, for example every radio. The feature is developed on its own branch, so that main keeps working while the feature is unfinished.\n\nA1. Create the branch\n\nCreate a branch named add-search and switch to it:\ngit switch -c add-search\ngit branch\n\n\n\n\n\n\n\nQuestion 1. Before running the next step, predict the output of git log --oneline: does it show the same commits as before, and which branch names appear on the first line, next to the newest commit? Then run git log --oneline to check.\n\n\n\n\n\nA2. Add the search command\n\nChange kitbook.py so that python kitbook.py search radio prints every resource whose name contains the word “radio”, ignoring upper and lower case. The code below is one way to do it.\n\n\n\n\n\n\n\nTipCode for the search command\n\n\n\n\n\nAdd this function above the function book:\ndef search(word):\n    for resource in load_resources():\n        if word.lower() in resource[\"name\"].lower():\n            print(f\"{resource['code']:&lt;8} {resource['type']:&lt;10} {resource['name']}\")\nIn the function main, add these lines above the line if args[:1] == [\"book\"]:\n    if args[:1] == [\"search\"] and len(args) == 2:\n        search(args[1])\n        return 0\nIn the usage text at the top of the file, add the line python kitbook.py search WORD below the line for list.\n\n\n\n\nTest the command:\npython kitbook.py search radio\nCommit the change on the branch:\ngit add kitbook.py\ngit commit -m \"Add a search command\"\n\n\n\nA3. Switch back to main\n\n\n\n\n\n\nQuestion 2. Before running the commands below, predict whether search will work on main. After running them, explain why the contents of kitbook.py changed although no file was edited.\n\n\n\n\nSwitch to main and run the same command:\ngit switch main\npython kitbook.py search radio\nView every branch:\ngit log --oneline --graph --all\nThe label add-search is on the newest commit, and HEAD -&gt; main is one commit below it."
+  },
+  {
+    "objectID": "labs/week01-friday.html#part-b-a-fast-forward-merge",
+    "href": "labs/week01-friday.html#part-b-a-fast-forward-merge",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Part B: A Fast-Forward Merge",
+    "text": "Part B: A Fast-Forward Merge\nThe search feature is finished and tested, so it is merged into main.\n\nCheck that main is the branch in use, then merge:\ngit branch\ngit merge add-search\nThe output contains the line Fast-forward.\nCheck that search now works on main:\npython kitbook.py search radio\ngit log --oneline --graph --all\n\n\n\n\n\n\n\nQuestion 3. Why was a fast-forward possible here? Answer in terms of the commits on main and on add-search.\n\n\n\n\nDelete the merged branch:\ngit branch -d add-search\ngit branch\n\n\n\n\n\n\n\nQuestion 4. After git branch -d add-search, is the commit “Add a search command” deleted? Which command shows the answer?"
+  },
+  {
+    "objectID": "labs/week01-friday.html#part-c-two-branches-and-a-merge-commit",
+    "href": "labs/week01-friday.html#part-c-two-branches-and-a-merge-commit",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Part C: Two Branches and a Merge Commit",
+    "text": "Part C: Two Branches and a Merge Commit\nTwo changes are now developed at the same time: new rooms in resources.csv, and a clearer help text in kitbook.py. Both branches start from the same commit on main. Both branches are created and committed before either one is merged.\n\nC1. A branch for the new rooms\n\nFrom main, create a branch named add-rooms:\ngit switch main\ngit switch -c add-rooms\nAdd these two lines at the end of resources.csv, then save the file:\nRM-102,Briefing room B,room\nRM-210,Simulation lab,room\nCheck the change with python kitbook.py list room, then commit:\ngit add resources.csv\ngit commit -m \"Add briefing room B and the simulation lab\"\n\n\n\nC2. A branch for the help text\nUsers have booked a resource for one day too few, because the help text does not say whether the end date is included.\n\nSwitch back to main and create a branch named fix-help-text:\ngit switch main\ngit switch -c fix-help-text\nIn the usage text at the top of kitbook.py, add this line below the line about the date format:\nThe end date is the last day of the booking.\nCheck the change with python kitbook.py, which prints the usage text, then commit:\ngit add kitbook.py\ngit commit -m \"Explain that the end date is the last day of the booking\"\nView every branch:\ngit log --oneline --graph --all\nThe graph now splits into two lines after the commit labelled main.\n\n\n\nC3. Merge both branches\n\nSwitch to main and merge the rooms:\ngit switch main\ngit merge add-rooms\n\n\n\n\n\n\n\nQuestion 5. Before running the next step, predict whether merging fix-help-text will be a fast-forward or create a merge commit, and explain why.\n\n\n\n\nMerge the help text. The option --no-edit keeps the default commit message, so no editor opens.\ngit merge --no-edit fix-help-text\nCheck that main now contains both changes:\npython kitbook.py list room\npython kitbook.py"
+  },
+  {
+    "objectID": "labs/week01-friday.html#part-d-reading-the-history-and-deleting-branches",
+    "href": "labs/week01-friday.html#part-d-reading-the-history-and-deleting-branches",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Part D: Reading the History and Deleting Branches",
+    "text": "Part D: Reading the History and Deleting Branches\n\nView the history and the newest commit:\ngit log --oneline --graph --all\ngit show --no-patch HEAD\n\n\n\n\n\n\n\nQuestion 6. How many parents does the newest commit have? Which line of which output shows them, and which branch did each parent come from?\n\n\n\n\n\n\n\n\n\nQuestion 7. The two branches were merged without any problem. What about the two changes made this possible?\n\n\n\n\nDelete both merged branches:\ngit branch -d add-rooms fix-help-text\ngit branch\nOnly main remains.\n\n\n\n\n\n\n\nQuestion 8. The next feature lets a member join a waiting list for a resource that is already booked. Propose a branch name for this work and explain the choice in one sentence."
+  },
+  {
+    "objectID": "labs/week01-friday.html#recording-the-answers",
+    "href": "labs/week01-friday.html#recording-the-answers",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Recording the Answers",
+    "text": "Recording the Answers\n\nCheck that answers-friday.md contains an answer to each of the eight questions, numbered 1 to 8.\nCommit it on main:\ngit add answers-friday.md\ngit commit -m \"Add answers to the Friday questions\""
+  },
+  {
+    "objectID": "labs/week01-friday.html#check-off",
+    "href": "labs/week01-friday.html#check-off",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Check-off",
+    "text": "Check-off\nBefore leaving, each student shows the output of git log --oneline --graph to the instructor. After Thursday’s commits, the history contains these commits, from oldest to newest:\n\nThe search command\nThe new rooms and the help-text fix, on two lines of the graph\nThe merge commit that joins the two lines\nThe answers to the Friday questions\n\nThe instructor reads answers-friday.md and then asks two short questions at the computer, such as:\n\nWhich branch is in use right now, and how can you tell?\nWhy did one merge create a new commit and the other did not?\nWhat happens to the files on disk when you switch branches?\nAfter a branch is deleted, how would you find the commits that were made on it?"
+  },
+  {
+    "objectID": "labs/week01-friday.html#extension-optional",
+    "href": "labs/week01-friday.html#extension-optional",
+    "title": "Week 1 Friday Exercise: Branches and Merges",
+    "section": "Extension (optional)",
+    "text": "Extension (optional)\nThis extension shows what git branch -d protects against.\n\nCreate a branch named try-delete, change any line of README.md and commit the change on the branch.\nSwitch to main and run git branch -d try-delete.\nRead the message that Git prints. Then explain, in answers-friday.md, what would be lost if Git deleted the branch, and why git branch -D, which deletes without this check, calls for care.\nDelete the branch with git branch -D try-delete. Its commit no longer appears in git log --oneline --all."
+  },
+  {
+    "objectID": "labs/lab01.html",
+    "href": "labs/lab01.html",
+    "title": "Lab 1: Git Basics",
+    "section": "",
+    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
+  },
+  {
+    "objectID": "labs/lab01.html#overview",
+    "href": "labs/lab01.html#overview",
+    "title": "Lab 1: Git Basics",
+    "section": "",
+    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
+  },
+  {
+    "objectID": "labs/lab01.html#part-a-setup",
+    "href": "labs/lab01.html#part-a-setup",
+    "title": "Lab 1: Git Basics",
+    "section": "Part A: Setup",
+    "text": "Part A: Setup\nThis part is done together during the demonstration. A student who missed it runs these commands before Part B.\n\nDownload kitbook-practice.zip and unzip it.\nOpen a terminal in the kitbook-practice folder.\nRun:\n\ngit --version\ngit config --global user.name \"Your Name\"\ngit config --global user.email \"your.email@example.org\"\ngit init -b main\ngit add .\ngit commit -m \"Add starting files\"\ngit log --oneline\nThe last command shows one commit, “Add starting files”.\nOn macOS, the commands in this lab use python. If the terminal reports that python is not found, use python3 instead."
+  },
+  {
+    "objectID": "labs/lab01.html#part-b-recording-changes",
+    "href": "labs/lab01.html#part-b-recording-changes",
+    "title": "Lab 1: Git Basics",
+    "section": "Part B: Recording Changes",
+    "text": "Part B: Recording Changes\n\nB1. Add a resource\n\nOpen resources.csv in VS Code and add this line at the end, then save the file:\nGPS-01,GPS receiver 1,equipment\nRun git status. The file resources.csv is listed under Changes not staged for commit.\nRun git diff. The new line starts with +.\n\n\n\n\n\n\n\nQuestion 1. Before running the next step, predict whether git diff (without --staged) will show anything after git add resources.csv, and explain why. Then run git diff after step 4 to check.\n\n\n\n\nRun git add resources.csv, then git status again. The file is now under Changes to be committed.\nRun git diff --staged. It shows the same line, now in the staging area.\nCommit the change:\ngit commit -m \"Add GPS receiver 1\"\n\n\n\n\n\n\n\nQuestion 2. git status now reports nothing to commit. Where is the GPS line now: in the working directory, the staging area, the repository, or more than one of these?\n\n\n\n\n\nB2. Reject bookings that end before they start\nThe program currently accepts a booking whose end date is before its start date.\n\nTry it:\npython kitbook.py book RAD-01 2027-01-22 2027-01-20 \"Wrong dates\"\nThe program prints “Booked RAD-01 …”, which is wrong.\nIn kitbook.py, in the function book, add a check after the line end = date.fromisoformat(end_text). When end is before start, the function prints “The end date cannot be before the start date.” and returns 1 without recording the booking.\nRun the same command again. The program now prints the error message.\nCheck that a correct booking still works:\npython kitbook.py book RAD-01 2027-01-20 2027-01-21 \"Navigation exercise\"\nRun git diff and read the added lines.\nStage and commit the change with a message that says what changed, for example “Reject bookings that end before they start”.\n\n\n\n\n\n\n\nQuestion 3. A teammate reads only the output of git log --oneline. What does your B2 commit message tell them about the change?"
+  },
+  {
+    "objectID": "labs/lab01.html#part-c-one-change-per-commit",
+    "href": "labs/lab01.html#part-c-one-change-per-commit",
+    "title": "Lab 1: Git Basics",
+    "section": "Part C: One Change per Commit",
+    "text": "Part C: One Change per Commit\nThe list command shows every resource. The unit wants to list only one type, for example only equipment.\n\nC1. Add a type filter\n\nChange kitbook.py so that python kitbook.py list equipment shows only resources of type equipment. python kitbook.py list without a type still shows every resource.\nTest both commands.\n\n\n\nC2. Document the type filter\n\nIn README.md, under “Run”, add an example of the new command:\npython kitbook.py list equipment\nRun git status. Two files are changed: kitbook.py and README.md.\n\n\n\nC3. Record the two changes as two commits\nThe code and the documentation are recorded separately, so that each commit contains one complete change.\n\nStage both files by mistake:\ngit add .\ngit status\nRemove README.md from the staging area. The change itself is kept.\ngit restore --staged README.md\ngit status\nOnly kitbook.py is now under Changes to be committed.\n\n\n\n\n\n\n\nQuestion 4. Where is the change to README.md now: lost, in the staging area, or in the working directory? Which output shows it?\n\n\n\n\nCommit the code: git commit -m \"Add an optional type filter to the list command\"\nStage and commit the documentation in a second commit, with its own message.\nRun git log --oneline. The two changes appear as two separate commits.\n\n\n\n\n\n\n\nQuestion 5. Give one situation in which having the code and the documentation in separate commits is useful."
+  },
+  {
+    "objectID": "labs/lab01.html#part-d-returning-to-earlier-versions",
+    "href": "labs/lab01.html#part-d-returning-to-earlier-versions",
+    "title": "Lab 1: Git Basics",
+    "section": "Part D: Returning to Earlier Versions",
+    "text": "Part D: Returning to Earlier Versions\nThe commands in this part need commit identifiers. git log --oneline lists them: the identifier is the first word of each line, for example 2e35885. Each student’s identifiers are different.\n\nD1. View an earlier version of a file\n\nFind the identifier of the commit “Add starting files”.\nShow resources.csv as it was in that commit, replacing &lt;commit&gt; with the identifier:\ngit show &lt;commit&gt;:resources.csv\nThe GPS receiver is not in the list.\n\n\n\n\n\n\n\nQuestion 6. Did git show &lt;commit&gt;:resources.csv change the file on disk? Which command confirms the answer?\n\n\n\n\n\nD2. Compare two commits\n\nShow every change made since the first commit:\ngit diff &lt;commit&gt; HEAD\nRun git show with the identifier of the commit that added the date check. It shows only the lines that this commit changed.\n\n\n\n\n\n\n\nQuestion 7. Which of the two commands in D2 shows more lines, and why?\n\n\n\n\n\nD3. Restore an earlier version of a file\nGPS receiver 1 was returned to the main depot, so it must be removed from resources.csv. The version of resources.csv in the first commit has the right content.\n\nRestore that version:\ngit restore --source=&lt;commit&gt; resources.csv\nRun git diff. The GPS line appears with a -, meaning it is removed.\nStage and commit the change, with a message that says what changed and why.\nRun git log --oneline.\n\n\n\n\n\n\n\nQuestion 8. The GPS line is no longer in resources.csv. Is the commit that added it gone from the history? Which command would show the GPS line again?\n\n\n\n\n\nD4. Undo an uncommitted change\n\nOpen kitbook.py, delete any line, and save the file.\nRun git status and git diff to see the change.\n\n\n\n\n\n\n\nQuestion 9. Before running the next step, predict what kitbook.py will contain after git restore kitbook.py. Why can this step not be undone?\n\n\n\n\nDiscard it:\ngit restore kitbook.py\ngit status\ngit status reports “nothing to commit, working tree clean”.\nRun python kitbook.py list to check that the program works again."
+  },
+  {
+    "objectID": "labs/lab01.html#part-e-files-that-git-ignores",
+    "href": "labs/lab01.html#part-e-files-that-git-ignores",
+    "title": "Lab 1: Git Basics",
+    "section": "Part E: Files That Git Ignores",
+    "text": "Part E: Files That Git Ignores\n\nRun ls (macOS) or dir (Windows). The folder contains bookings.csv, created by the bookings made in Part B.\nRun git status. It does not list bookings.csv.\nOpen .gitignore and read its content.\n\n\n\n\n\n\n\nQuestion 10. Why does git status not list bookings.csv? What would git status show if .gitignore were deleted?"
+  },
+  {
+    "objectID": "labs/lab01.html#recording-the-answers",
+    "href": "labs/lab01.html#recording-the-answers",
+    "title": "Lab 1: Git Basics",
+    "section": "Recording the Answers",
+    "text": "Recording the Answers\n\nCheck that answers.md contains an answer to each of the ten questions, numbered 1 to 10.\nCommit it:\ngit add answers.md\ngit commit -m \"Add answers to the lab questions\""
+  },
+  {
+    "objectID": "labs/lab01.html#check-off",
+    "href": "labs/lab01.html#check-off",
+    "title": "Lab 1: Git Basics",
+    "section": "Check-off",
+    "text": "Check-off\nBefore leaving, each student shows the output of git log --oneline to the instructor. The history contains these commits, in this order, with each student’s own messages:\n\nAdd starting files\nAdd GPS receiver 1\nThe date check\nThe type filter (code)\nThe type filter (documentation)\nThe removal of GPS receiver 1\nThe answers to the lab questions\n\nThe instructor reads answers.md and then asks two short questions at the computer, such as:\n\nWhich commit added the date check, and how did you find it?\nWhat is in the staging area right now, and how can you tell?\nWhat is the difference between git diff and git diff --staged?\nHow would you see resources.csv as it was after the GPS receiver was added?"
+  },
+  {
+    "objectID": "labs/lab01.html#extension-optional",
+    "href": "labs/lab01.html#extension-optional",
+    "title": "Lab 1: Git Basics",
+    "section": "Extension (optional)",
+    "text": "Extension (optional)\nRewrite each poor commit message below as a useful one. Each useful message says what changed and, when it is not obvious, why.\n\n\n\n\n\n\n\nPoor message\nChange it describes\n\n\n\n\nupdate\nA new room, Briefing room B, added to resources.csv\n\n\nfix\nThe book command now accepts resource codes typed in lower case\n\n\nstuff\nThe README now explains the date format\n\n\nasdf\nTwo bookings in the past removed from the test data"
   },
   {
     "objectID": "company.html",
@@ -210,6 +336,160 @@
     "text": "Lab Tasks\n\n\n\nPart\nContent\n\n\n\n\nB\nRecording changes\n\n\nC\nOne change per commit\n\n\nD\nReturning to earlier versions\n\n\nE\nFiles that Git ignores\n\n\nCheck-off\nHistory and two questions at the computer\n\n\n\n\nInstructions: Lab 1 on the course site"
   },
   {
+    "objectID": "ethics.html",
+    "href": "ethics.html",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#format",
+    "href": "ethics.html#format",
+    "title": "Ethics Presentations",
+    "section": "",
+    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
+  },
+  {
+    "objectID": "ethics.html#requirements",
+    "href": "ethics.html#requirements",
+    "title": "Ethics Presentations",
+    "section": "Requirements",
+    "text": "Requirements\nA presentation:\n\nanalyzes one or more real cases,\nidentifies the ethical issue clearly,\nlinks the analysis to recognized principles or a professional code, such as the ACM Code of Ethics."
+  },
+  {
+    "objectID": "ethics.html#topics",
+    "href": "ethics.html#topics",
+    "title": "Ethics Presentations",
+    "section": "Topics",
+    "text": "Topics\nThe list of topics will be published later in the term. Each student then chooses a topic, which the instructor approves."
+  },
+  {
+    "objectID": "ethics.html#assessment",
+    "href": "ethics.html#assessment",
+    "title": "Ethics Presentations",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nPresentation\n10%\n\n\nEngagement in the discussions of other presentations\n5%"
+  },
+  {
+    "objectID": "slides/week01-branches.html#working-on-two-changes-at-once",
+    "href": "slides/week01-branches.html#working-on-two-changes-at-once",
+    "title": "Branches and Merges",
+    "section": "Working on Two Changes at Once",
+    "text": "Working on Two Changes at Once\n\nTwo developers change Kitbook in the same week.\n\nOne adds a new feature, which takes several days.\nThe other fixes a small error in the help text.\n\nThe fix should reach users without waiting for the unfinished feature.\nMeanwhile, the shared version of the code must keep working at every moment.\nGit supports this situation with branches."
+  },
+  {
+    "objectID": "slides/week01-branches.html#branch",
+    "href": "slides/week01-branches.html#branch",
+    "title": "Branches and Merges",
+    "section": "Branch",
+    "text": "Branch\n\n\n\nBranch: a named line of development. Technically, a branch is a label that points to one commit.\nmain is the branch created by git init. It holds the shared, working version of the project.\nHEAD: Git’s marker for the branch currently in use. A new commit is added to that branch.\n\n\ne3406c75bd4f8aHEAD → main"
+  },
+  {
+    "objectID": "slides/week01-branches.html#creating-and-switching-to-a-branch",
+    "href": "slides/week01-branches.html#creating-and-switching-to-a-branch",
+    "title": "Branches and Merges",
+    "section": "Creating and Switching to a Branch",
+    "text": "Creating and Switching to a Branch\n$ git switch -c add-search\nSwitched to a new branch 'add-search'\n$ git branch\n* add-search\n  main\n\n\n\ngit switch -c add-search creates the branch add-search and switches to it.\ngit branch lists the branches. The * marks the branch in use.\n\n\ne3406c75bd4f8aHEAD → add-searchmain"
+  },
+  {
+    "objectID": "slides/week01-branches.html#committing-on-a-branch",
+    "href": "slides/week01-branches.html#committing-on-a-branch",
+    "title": "Branches and Merges",
+    "section": "Committing on a Branch",
+    "text": "Committing on a Branch\n$ git add kitbook.py\n$ git commit -m \"Add a search command\"\n[add-search ff8d43a] Add a search command\n 1 file changed, 10 insertions(+)\n\n\n\nThe new commit is added to add-search only.\nThe label add-search moves to the new commit. The label main stays where it was.\n\n\ne3406c75bd4f8aff8d43amainHEAD → add-search"
+  },
+  {
+    "objectID": "slides/week01-branches.html#running-the-branch-version",
+    "href": "slides/week01-branches.html#running-the-branch-version",
+    "title": "Branches and Merges",
+    "section": "Running the Branch Version",
+    "text": "Running the Branch Version\n$ python3 kitbook.py search radio\nRAD-01   equipment  Handheld radio set 1\nRAD-02   equipment  Handheld radio set 2\nRAD-03   equipment  Handheld radio set 3\nRAD-04   equipment  Handheld radio set 4\n\nOn add-search, the program has the new search command.\nThe command prints every resource whose name contains the search word."
+  },
+  {
+    "objectID": "slides/week01-branches.html#switching-back-to-main",
+    "href": "slides/week01-branches.html#switching-back-to-main",
+    "title": "Branches and Merges",
+    "section": "Switching Back to main",
+    "text": "Switching Back to main\n$ git switch main\nSwitched to branch 'main'\n\n\n\ngit switch main moves HEAD to main.\nGit also changes the files on disk to their version in the commit that main points to.\nThe commit on add-search is unchanged. Switching back to add-search restores its version of the files.\n\n\ne3406c75bd4f8aff8d43aHEAD → mainadd-search"
+  },
+  {
+    "objectID": "slides/week01-branches.html#running-the-main-version",
+    "href": "slides/week01-branches.html#running-the-main-version",
+    "title": "Branches and Merges",
+    "section": "Running the main Version",
+    "text": "Running the main Version\n$ python3 kitbook.py search radio\nKitbook practice program.\n\nUsage:\n    python kitbook.py list\n    python kitbook.py book CODE START END PURPOSE\n\nDates use the format YYYY-MM-DD, for example 2027-01-20.\n\nOn main, kitbook.py has no search command yet, so the program prints its usage text."
+  },
+  {
+    "objectID": "slides/week01-branches.html#viewing-all-branches",
+    "href": "slides/week01-branches.html#viewing-all-branches",
+    "title": "Branches and Merges",
+    "section": "Viewing All Branches",
+    "text": "Viewing All Branches\n$ git log --oneline --graph --all\n* ff8d43a (add-search) Add a search command\n* 5bd4f8a (HEAD -&gt; main) Add handheld radio set 4\n* e3406c7 Add starting files\n\n--graph draws the lines between commits.\n--all includes every branch, not only the branch in use.\nThe names in brackets show where each branch label points."
+  },
+  {
+    "objectID": "slides/week01-branches.html#fast-forward-merge",
+    "href": "slides/week01-branches.html#fast-forward-merge",
+    "title": "Branches and Merges",
+    "section": "Fast-Forward Merge",
+    "text": "Fast-Forward Merge\n$ git merge add-search\nUpdating 5bd4f8a..ff8d43a\nFast-forward\n kitbook.py | 10 ++++++++++\n 1 file changed, 10 insertions(+)\n\n\n\nMerge: combining the commits of another branch into the branch in use.\nmain had no new commits since add-search started, so Git only moves the label main forward.\nFast-forward: a merge that creates no new commit.\n\n\ne3406c75bd4f8aff8d43aHEAD → mainadd-search"
+  },
+  {
+    "objectID": "slides/week01-branches.html#deleting-a-merged-branch",
+    "href": "slides/week01-branches.html#deleting-a-merged-branch",
+    "title": "Branches and Merges",
+    "section": "Deleting a Merged Branch",
+    "text": "Deleting a Merged Branch\n$ git branch -d add-search\nDeleted branch add-search (was ff8d43a).\n\n\n\ngit branch -d deletes only the label. The commits stay in the history of main.\nGit refuses to delete with -d a branch whose commits are not merged yet.\n\n\ne3406c75bd4f8aff8d43aHEAD → main"
+  },
+  {
+    "objectID": "slides/week01-branches.html#a-branch-for-new-rooms",
+    "href": "slides/week01-branches.html#a-branch-for-new-rooms",
+    "title": "Branches and Merges",
+    "section": "A Branch for New Rooms",
+    "text": "A Branch for New Rooms\n$ git switch -c add-rooms\n$ git add resources.csv\n$ git commit -m \"Add briefing room B and the simulation lab\"\n[add-rooms f195153] Add briefing room B and the simulation lab\n 1 file changed, 2 insertions(+)\n\n\n\nThe branch add-rooms starts from the commit that main points to.\nIts commit changes resources.csv only.\n\n\nff8d43af195153mainHEAD → add-rooms"
+  },
+  {
+    "objectID": "slides/week01-branches.html#a-branch-for-the-help-text",
+    "href": "slides/week01-branches.html#a-branch-for-the-help-text",
+    "title": "Branches and Merges",
+    "section": "A Branch for the Help Text",
+    "text": "A Branch for the Help Text\n$ git switch main\n$ git switch -c fix-help-text\n$ git add kitbook.py\n$ git commit -m \"Explain that the end date is the last day of the booking\"\n[fix-help-text 4704444] Explain that the end date is the last day of the booking\n 1 file changed, 1 insertion(+)\n\n\n\nfix-help-text also starts from the commit that main points to.\nIts commit changes kitbook.py only.\nThe two branches now each have a commit that the other does not have.\n\n\nff8d43af1951534704444mainadd-roomsHEAD → fix-help-text"
+  },
+  {
+    "objectID": "slides/week01-branches.html#merging-the-first-branch",
+    "href": "slides/week01-branches.html#merging-the-first-branch",
+    "title": "Branches and Merges",
+    "section": "Merging the First Branch",
+    "text": "Merging the First Branch\n$ git switch main\n$ git merge add-rooms\nUpdating ff8d43a..f195153\nFast-forward\n resources.csv | 2 ++\n 1 file changed, 2 insertions(+)\n\n\n\nmain had not moved, so this merge is a fast-forward too.\nmain now contains the new rooms, but not the help-text fix.\n\n\nff8d43af1951534704444HEAD → mainadd-roomsfix-help-text"
+  },
+  {
+    "objectID": "slides/week01-branches.html#merge-commit",
+    "href": "slides/week01-branches.html#merge-commit",
+    "title": "Branches and Merges",
+    "section": "Merge Commit",
+    "text": "Merge Commit\n$ git merge --no-edit fix-help-text\nMerge made by the 'ort' strategy.\n kitbook.py | 1 +\n 1 file changed, 1 insertion(+)\n\n\n\nEach branch has a commit the other does not have, so a fast-forward is not possible.\nGit records a merge commit: a commit with two parents.\n--no-edit keeps the default commit message.\n\n\nff8d43af1951534704444c8fdd1bfix-help-textHEAD → main"
+  },
+  {
+    "objectID": "slides/week01-branches.html#reading-a-merge-in-the-history",
+    "href": "slides/week01-branches.html#reading-a-merge-in-the-history",
+    "title": "Branches and Merges",
+    "section": "Reading a Merge in the History",
+    "text": "Reading a Merge in the History\n$ git log --oneline --graph --all\n*   c8fdd1b (HEAD -&gt; main) Merge branch 'fix-help-text'\n|\\  \n| * 4704444 (fix-help-text) Explain that the end date is the last day of the booking\n* | f195153 (add-rooms) Add briefing room B and the simulation lab\n|/  \n* ff8d43a Add a search command\n* 5bd4f8a Add handheld radio set 4\n* e3406c7 Add starting files\n$ git show --no-patch HEAD\ncommit c8fdd1b694c07f1b5efe20423a5f8b7ad9760876 (HEAD -&gt; main)\nMerge: f195153 4704444\nAuthor: Jordan Lee &lt;jordan.lee@example.org&gt;\nDate:   Fri Jan 15 10:21:00 2027 -0500\n\n    Merge branch 'fix-help-text'\n\nThe line Merge: lists the two parents of the merge commit."
+  },
+  {
+    "objectID": "slides/week01-branches.html#naming-branches",
+    "href": "slides/week01-branches.html#naming-branches",
+    "title": "Branches and Merges",
+    "section": "Naming Branches",
+    "text": "Naming Branches\n\nOne question separates a useful branch name from a poor one: does the name say what the work is?\n\n\n\n\nPoor name\nUseful name\n\n\n\n\ntest\nadd-search\n\n\njordan\nfix-help-text\n\n\nnew-stuff\nadd-waitlist\n\n\n\n\nNames use lower case and hyphens, and describe one piece of work.\nA branch is deleted after it is merged."
+  },
+  {
+    "objectID": "slides/week01-branches.html#exercise-tasks",
+    "href": "slides/week01-branches.html#exercise-tasks",
+    "title": "Branches and Merges",
+    "section": "Exercise Tasks",
+    "text": "Exercise Tasks\n\n\n\nPart\nContent\n\n\n\n\nA\nA feature on a branch\n\n\nB\nA fast-forward merge\n\n\nC\nTwo branches and a merge commit\n\n\nD\nReading the history and deleting branches\n\n\nCheck-off\nHistory graph, answers and two questions at the computer\n\n\n\n\nInstructions: Week 1 Friday exercise on the course site"
+  },
+  {
     "objectID": "slides/week01-course-introduction.html#scope-of-the-course",
     "href": "slides/week01-course-introduction.html#scope-of-the-course",
     "title": "CSE362 Software Engineering and Professional Practice",
@@ -385,74 +665,18 @@
     "text": "Before Thursday’s Lab\n\nRequired before the lab:\n\na GitHub account, with the username sent to the instructor,\nGit, Python 3 and VS Code installed on a laptop,\nthe Slack invitation accepted.\n\nCourse site: https://elmezouar-lab.github.io/cse362-site/"
   },
   {
-    "objectID": "labs/lab01.html",
-    "href": "labs/lab01.html",
-    "title": "Lab 1: Git Basics",
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Slides",
     "section": "",
-    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
+    "text": "Slides are added here before each session. Each deck opens in the browser. The HTML download works offline exactly as in class. The PDF has one page per slide, for printing or notes. In a deck, the arrow keys move between slides, and the slide number appears at the bottom right.\n\n\n\nWeek\nSession\nSlides\nOffline\n\n\n\n\n1\nCourse and company introduction\nOpen\nHTML · PDF\n\n\n1\nGit basics (Thursday lab)\nOpen\nHTML · PDF\n\n\n1\nBranches and merges (Friday session)\nOpen\nHTML · PDF"
   },
   {
-    "objectID": "labs/lab01.html#overview",
-    "href": "labs/lab01.html#overview",
-    "title": "Lab 1: Git Basics",
+    "objectID": "labs/index.html",
+    "href": "labs/index.html",
+    "title": "Labs",
     "section": "",
-    "text": "In this lab, each student records, inspects and restores changes in a small program with Git. All work happens on the student’s own computer. GitHub is not used until week 2.\nSlides for this lab: Git Basics.\n\n\n\n\n\n\n\n\nPart\nContent\nTime\n\n\n\n\nA\nSetup, done together during the demonstration\nDuring the slides\n\n\nB\nRecording changes\n20 min\n\n\nC\nOne change per commit\n20 min\n\n\nD\nReturning to earlier versions\n25 min\n\n\nE\nFiles that Git ignores\n5 min\n\n\nCheck-off\nHistory, answers and two questions at the computer\n15 min\n\n\n\n\n\nTen questions appear in the parts below. Each answer goes in a file named answers.md in the kitbook-practice folder, and is a sentence or two long. Some questions ask for a prediction: the prediction is written down before the command is run, then checked. The file is committed at the end of the lab (see “Recording the Answers”).\n\n\n\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nRepository\nA project folder together with the full record of its changes\n\n\nCommit\nA recorded snapshot of the project at one moment\n\n\nWorking directory\nThe files as they are on disk now\n\n\nStaging area\nThe set of changes selected for the next commit\n\n\nDiff\nA listing of the lines that differ between two versions of a file\n\n\nHEAD\nGit’s name for the latest commit\n\n\n\n\n\n\nkitbook-practice is a small program based on Kitbook. It lists a unit’s resources and records bookings in a file named bookings.csv.\n\n\n\nFile\nContent\n\n\n\n\nresources.csv\nOne line per resource: code, name and type\n\n\nkitbook.py\nThe program\n\n\nREADME.md\nHow to run the program\n\n\n.gitignore\nFiles that Git does not record"
-  },
-  {
-    "objectID": "labs/lab01.html#part-a-setup",
-    "href": "labs/lab01.html#part-a-setup",
-    "title": "Lab 1: Git Basics",
-    "section": "Part A: Setup",
-    "text": "Part A: Setup\nThis part is done together during the demonstration. A student who missed it runs these commands before Part B.\n\nDownload kitbook-practice.zip and unzip it.\nOpen a terminal in the kitbook-practice folder.\nRun:\n\ngit --version\ngit config --global user.name \"Your Name\"\ngit config --global user.email \"your.email@example.org\"\ngit init -b main\ngit add .\ngit commit -m \"Add starting files\"\ngit log --oneline\nThe last command shows one commit, “Add starting files”.\nOn macOS, the commands in this lab use python. If the terminal reports that python is not found, use python3 instead."
-  },
-  {
-    "objectID": "labs/lab01.html#part-b-recording-changes",
-    "href": "labs/lab01.html#part-b-recording-changes",
-    "title": "Lab 1: Git Basics",
-    "section": "Part B: Recording Changes",
-    "text": "Part B: Recording Changes\n\nB1. Add a resource\n\nOpen resources.csv in VS Code and add this line at the end, then save the file:\nGPS-01,GPS receiver 1,equipment\nRun git status. The file resources.csv is listed under Changes not staged for commit.\nRun git diff. The new line starts with +.\n\n\n\n\n\n\n\nQuestion 1. Before running the next step, predict whether git diff (without --staged) will show anything after git add resources.csv, and explain why. Then run git diff after step 4 to check.\n\n\n\n\nRun git add resources.csv, then git status again. The file is now under Changes to be committed.\nRun git diff --staged. It shows the same line, now in the staging area.\nCommit the change:\ngit commit -m \"Add GPS receiver 1\"\n\n\n\n\n\n\n\nQuestion 2. git status now reports nothing to commit. Where is the GPS line now: in the working directory, the staging area, the repository, or more than one of these?\n\n\n\n\n\nB2. Reject bookings that end before they start\nThe program currently accepts a booking whose end date is before its start date.\n\nTry it:\npython kitbook.py book RAD-01 2027-01-22 2027-01-20 \"Wrong dates\"\nThe program prints “Booked RAD-01 …”, which is wrong.\nIn kitbook.py, in the function book, add a check after the line end = date.fromisoformat(end_text). When end is before start, the function prints “The end date cannot be before the start date.” and returns 1 without recording the booking.\nRun the same command again. The program now prints the error message.\nCheck that a correct booking still works:\npython kitbook.py book RAD-01 2027-01-20 2027-01-21 \"Navigation exercise\"\nRun git diff and read the added lines.\nStage and commit the change with a message that says what changed, for example “Reject bookings that end before they start”.\n\n\n\n\n\n\n\nQuestion 3. A teammate reads only the output of git log --oneline. What does your B2 commit message tell them about the change?"
-  },
-  {
-    "objectID": "labs/lab01.html#part-c-one-change-per-commit",
-    "href": "labs/lab01.html#part-c-one-change-per-commit",
-    "title": "Lab 1: Git Basics",
-    "section": "Part C: One Change per Commit",
-    "text": "Part C: One Change per Commit\nThe list command shows every resource. The unit wants to list only one type, for example only equipment.\n\nC1. Add a type filter\n\nChange kitbook.py so that python kitbook.py list equipment shows only resources of type equipment. python kitbook.py list without a type still shows every resource.\nTest both commands.\n\n\n\nC2. Document the type filter\n\nIn README.md, under “Run”, add an example of the new command:\npython kitbook.py list equipment\nRun git status. Two files are changed: kitbook.py and README.md.\n\n\n\nC3. Record the two changes as two commits\nThe code and the documentation are recorded separately, so that each commit contains one complete change.\n\nStage both files by mistake:\ngit add .\ngit status\nRemove README.md from the staging area. The change itself is kept.\ngit restore --staged README.md\ngit status\nOnly kitbook.py is now under Changes to be committed.\n\n\n\n\n\n\n\nQuestion 4. Where is the change to README.md now: lost, in the staging area, or in the working directory? Which output shows it?\n\n\n\n\nCommit the code: git commit -m \"Add an optional type filter to the list command\"\nStage and commit the documentation in a second commit, with its own message.\nRun git log --oneline. The two changes appear as two separate commits.\n\n\n\n\n\n\n\nQuestion 5. Give one situation in which having the code and the documentation in separate commits is useful."
-  },
-  {
-    "objectID": "labs/lab01.html#part-d-returning-to-earlier-versions",
-    "href": "labs/lab01.html#part-d-returning-to-earlier-versions",
-    "title": "Lab 1: Git Basics",
-    "section": "Part D: Returning to Earlier Versions",
-    "text": "Part D: Returning to Earlier Versions\nThe commands in this part need commit identifiers. git log --oneline lists them: the identifier is the first word of each line, for example 2e35885. Each student’s identifiers are different.\n\nD1. View an earlier version of a file\n\nFind the identifier of the commit “Add starting files”.\nShow resources.csv as it was in that commit, replacing &lt;commit&gt; with the identifier:\ngit show &lt;commit&gt;:resources.csv\nThe GPS receiver is not in the list.\n\n\n\n\n\n\n\nQuestion 6. Did git show &lt;commit&gt;:resources.csv change the file on disk? Which command confirms the answer?\n\n\n\n\n\nD2. Compare two commits\n\nShow every change made since the first commit:\ngit diff &lt;commit&gt; HEAD\nRun git show with the identifier of the commit that added the date check. It shows only the lines that this commit changed.\n\n\n\n\n\n\n\nQuestion 7. Which of the two commands in D2 shows more lines, and why?\n\n\n\n\n\nD3. Restore an earlier version of a file\nGPS receiver 1 was returned to the main depot, so it must be removed from resources.csv. The version of resources.csv in the first commit has the right content.\n\nRestore that version:\ngit restore --source=&lt;commit&gt; resources.csv\nRun git diff. The GPS line appears with a -, meaning it is removed.\nStage and commit the change, with a message that says what changed and why.\nRun git log --oneline.\n\n\n\n\n\n\n\nQuestion 8. The GPS line is no longer in resources.csv. Is the commit that added it gone from the history? Which command would show the GPS line again?\n\n\n\n\n\nD4. Undo an uncommitted change\n\nOpen kitbook.py, delete any line, and save the file.\nRun git status and git diff to see the change.\n\n\n\n\n\n\n\nQuestion 9. Before running the next step, predict what kitbook.py will contain after git restore kitbook.py. Why can this step not be undone?\n\n\n\n\nDiscard it:\ngit restore kitbook.py\ngit status\ngit status reports “nothing to commit, working tree clean”.\nRun python kitbook.py list to check that the program works again."
-  },
-  {
-    "objectID": "labs/lab01.html#part-e-files-that-git-ignores",
-    "href": "labs/lab01.html#part-e-files-that-git-ignores",
-    "title": "Lab 1: Git Basics",
-    "section": "Part E: Files That Git Ignores",
-    "text": "Part E: Files That Git Ignores\n\nRun ls (macOS) or dir (Windows). The folder contains bookings.csv, created by the bookings made in Part B.\nRun git status. It does not list bookings.csv.\nOpen .gitignore and read its content.\n\n\n\n\n\n\n\nQuestion 10. Why does git status not list bookings.csv? What would git status show if .gitignore were deleted?"
-  },
-  {
-    "objectID": "labs/lab01.html#recording-the-answers",
-    "href": "labs/lab01.html#recording-the-answers",
-    "title": "Lab 1: Git Basics",
-    "section": "Recording the Answers",
-    "text": "Recording the Answers\n\nCheck that answers.md contains an answer to each of the ten questions, numbered 1 to 10.\nCommit it:\ngit add answers.md\ngit commit -m \"Add answers to the lab questions\""
-  },
-  {
-    "objectID": "labs/lab01.html#check-off",
-    "href": "labs/lab01.html#check-off",
-    "title": "Lab 1: Git Basics",
-    "section": "Check-off",
-    "text": "Check-off\nBefore leaving, each student shows the output of git log --oneline to the instructor. The history contains these commits, in this order, with each student’s own messages:\n\nAdd starting files\nAdd GPS receiver 1\nThe date check\nThe type filter (code)\nThe type filter (documentation)\nThe removal of GPS receiver 1\nThe answers to the lab questions\n\nThe instructor reads answers.md and then asks two short questions at the computer, such as:\n\nWhich commit added the date check, and how did you find it?\nWhat is in the staging area right now, and how can you tell?\nWhat is the difference between git diff and git diff --staged?\nHow would you see resources.csv as it was after the GPS receiver was added?"
-  },
-  {
-    "objectID": "labs/lab01.html#extension-optional",
-    "href": "labs/lab01.html#extension-optional",
-    "title": "Lab 1: Git Basics",
-    "section": "Extension (optional)",
-    "text": "Extension (optional)\nRewrite each poor commit message below as a useful one. Each useful message says what changed and, when it is not obvious, why.\n\n\n\n\n\n\n\nPoor message\nChange it describes\n\n\n\n\nupdate\nA new room, Briefing room B, added to resources.csv\n\n\nfix\nThe book command now accepts resource codes typed in lower case\n\n\nstuff\nThe README now explains the date format\n\n\nasdf\nTwo bookings in the past removed from the test data"
+    "text": "Lab instructions are added here before each Thursday lab. Exercises for Friday company sessions appear in the same table.\n\n\n\nWeek\nLab\nInstructions\n\n\n\n\n1\nGit basics\nLab 1\n\n\n1\nBranches and merges (Friday)\nFriday exercise\n\n\n2\nPull requests and code review\nIn preparation\n\n\n3\nOnboarding to Kitbook\nIn preparation"
   },
   {
     "objectID": "index.html",
@@ -495,40 +719,5 @@
     "title": "CSE362 Software Engineering and Professional Practice",
     "section": "Tools",
     "text": "Tools\n\n\n\n\n\n\n\nTool\nUse\n\n\n\n\nGit and GitHub\nVersion control, pull requests, code review, continuous integration\n\n\nClaude Code\nCoding agent used for AI-assisted development\n\n\nSlack\nTeam communication\n\n\nPython and Flask\nLanguage and web framework of Kitbook"
-  },
-  {
-    "objectID": "ethics.html",
-    "href": "ethics.html",
-    "title": "Ethics Presentations",
-    "section": "",
-    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
-  },
-  {
-    "objectID": "ethics.html#format",
-    "href": "ethics.html#format",
-    "title": "Ethics Presentations",
-    "section": "",
-    "text": "Each student gives one presentation of about 25 minutes, followed by questions and discussion.\n\n\n\nPresentation\nDate\n\n\n\n\n1\nFriday, March 19\n\n\n2\nFriday, April 2\n\n\n3\nFriday, April 9"
-  },
-  {
-    "objectID": "ethics.html#requirements",
-    "href": "ethics.html#requirements",
-    "title": "Ethics Presentations",
-    "section": "Requirements",
-    "text": "Requirements\nA presentation:\n\nanalyzes one or more real cases,\nidentifies the ethical issue clearly,\nlinks the analysis to recognized principles or a professional code, such as the ACM Code of Ethics."
-  },
-  {
-    "objectID": "ethics.html#topics",
-    "href": "ethics.html#topics",
-    "title": "Ethics Presentations",
-    "section": "Topics",
-    "text": "Topics\nThe list of topics will be published later in the term. Each student then chooses a topic, which the instructor approves."
-  },
-  {
-    "objectID": "ethics.html#assessment",
-    "href": "ethics.html#assessment",
-    "title": "Ethics Presentations",
-    "section": "Assessment",
-    "text": "Assessment\n\n\n\nComponent\nWeight\n\n\n\n\nPresentation\n10%\n\n\nEngagement in the discussions of other presentations\n5%"
   }
 ]
